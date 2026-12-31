@@ -1,1249 +1,1213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rehan Ahmad | Amazon Brand Manager &amp; Ads Strategist</title>
-<meta name="description" content="Amazon Brand Manager &amp; Ads Strategist scaling 15+ Amazon brands across 3P Seller Central and 1P Vendor Central. Case studies, playbooks, and reporting architecture.">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>
-:root {
---navy: #0b1526;
---paper: #f6f4ee;
---ink: #152238;
---mute: #566176;
---line: #d8d8d0;
---coral: #ff6a2b;
---coral-dark: #b8430e;
---mint: #ff8a4c;
-}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rehan Ahmad | Amazon Brand Manager &amp; Ads Strategist</title>
+  <meta name="description" content="Amazon Brand Manager &amp; Ads Strategist scaling 15+ Amazon brands across 3P Seller Central and 1P Vendor Central. Case studies, playbooks, and reporting architecture.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --navy: #0b1526;
+      --paper: #f6f4ee;
+      --ink: #152238;
+      --mute: #566176;
+      --line: #d8d8d0;
+      --coral: #ff6a2b;
+      --coral-dark: #b8430e;
+      --mint: #ff8a4c;
+    }
 
-* {
-box-sizing: border-box;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-html {
-scroll-behavior: smooth;
-scroll-padding-top: 70px;
-}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 70px;
+    }
 
-body {
-margin: 0;
-background: var(--paper);
-color: var(--ink);
-font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
-font-variant-numeric: tabular-nums;
-overflow-x: hidden;
-}
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+      font-variant-numeric: tabular-nums;
+      overflow-x: hidden;
+    }
 
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-outline: 3px solid var(--coral);
-outline-offset: 2px;
-}
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--coral);
+      outline-offset: 2px;
+    }
 
-.wrap {
-max-width: 1120px;
-margin: 0 auto;
-padding: 0 22px;
-}
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
 
-.section-heading {
-border-left: 5px solid var(--coral);
-padding-left: 14px;
-font-weight: 700;
-letter-spacing: -0.02em;
-color: var(--navy);
-}
+    .section-heading {
+      border-left: 5px solid var(--coral);
+      padding-left: 14px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
 
-.chip {
-display: inline-flex;
-align-items: center;
-padding: 2px 9px;
-border-radius: 999px;
-font-size: 12px;
-font-weight: 600;
-background: #e6e7e0;
-color: #384358;
-white-space: nowrap;
-}
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #e6e7e0;
+      color: #384358;
+      white-space: nowrap;
+    }
 
-.chip-good {
-background: #d3eee5;
-color: #0f5a4b;
-}
+    .chip-good {
+      background: #d3eee5;
+      color: #0f5a4b;
+    }
 
-.chip-warn {
-background: #fbe6c2;
-color: #7a4b00;
-}
+    .chip-warn {
+      background: #fbe6c2;
+      color: #7a4b00;
+    }
 
-.chip-bad {
-background: #fbdcd7;
-color: #96200f;
-}
+    .chip-bad {
+      background: #fbdcd7;
+      color: #96200f;
+    }
 
-.shot-btn {
-width: 100%;
-aspect-ratio: 16 / 9;
-border: 1px solid var(--line);
-border-radius: 10px;
-background: #eef0ea;
-overflow: hidden;
-cursor: zoom-in;
-display: flex;
-align-items: center;
-justify-content: center;
-transition: border-color 0.2s ease, transform 0.2s ease;
-}
+    .shot-btn {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #eef0ea;
+      overflow: hidden;
+      cursor: zoom-in;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
 
-.shot-btn:hover {
-border-color: var(--coral-dark);
-transform: translateY(-1px);
-}
+    .shot-btn:hover {
+      border-color: var(--coral-dark);
+      transform: translateY(-1px);
+    }
 
-.shot-btn img {
-width: 100%;
-height: 100%;
-object-fit: cover;
-display: block;
-}
+    .shot-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
-.shot-btn.empty {
-border-style: dashed;
-cursor: default;
-background: #f8f7f3;
-}
+    .shot-btn.empty {
+      border-style: dashed;
+      cursor: default;
+      background: #f8f7f3;
+    }
 
-.shot-btn.empty:hover {
-transform: none;
-border-color: var(--line);
-}
+    .shot-btn.empty:hover {
+      transform: none;
+      border-color: var(--line);
+    }
 
-.shot-btn.empty img {
-display: none;
-}
+    .shot-btn.empty img {
+      display: none;
+    }
 
-dialog {
-width: min(96vw, 1080px);
-max-width: 96vw;
-height: min(90vh, 760px);
-padding: 0;
-border: 1px solid #31405a;
-border-radius: 12px;
-background: var(--navy);
-color: var(--paper);
-}
+    dialog {
+      width: min(96vw, 1080px);
+      max-width: 96vw;
+      height: min(90vh, 760px);
+      padding: 0;
+      border: 1px solid #31405a;
+      border-radius: 12px;
+      background: var(--navy);
+      color: var(--paper);
+    }
 
-dialog::backdrop {
-background: rgba(5, 10, 20, 0.86);
-}
+    dialog::backdrop {
+      background: rgba(5, 10, 20, 0.86);
+    }
 
-.toast {
-position: fixed;
-bottom: 20px;
-right: 20px;
-z-index: 70;
-background: var(--navy);
-color: var(--paper);
-border: 1px solid #3a4d6d;
-border-left: 4px solid var(--coral);
-padding: 12px 16px;
-border-radius: 10px;
-font-size: 14px;
-box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
-transform: translateY(20px);
-opacity: 0;
-pointer-events: none;
-transition: all 0.22s ease;
-}
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 70;
+      background: var(--navy);
+      color: var(--paper);
+      border: 1px solid #3a4d6d;
+      border-left: 4px solid var(--coral);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+      transform: translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
 
-.toast.show {
-transform: translateY(0);
-opacity: 1;
-}
-</style>
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
 </head>
 <body>
-<nav class="sticky top-0 z-40 bg-[#0b1526]/95 backdrop-blur border-b border-[#2a3b57] text-[#f6f4ee]">
-<div class="wrap flex items-center justify-between gap-4 py-3.5">
-<a href="#top" class="font-semibold tracking-tight text-white text-base no-underline flex items-center gap-2.5">
-<span class="inline-block w-2.5 h-2.5 rounded-full bg-[#ff6a2b]"></span>
-Rehan Ahmad
-</a>
-<div class="flex items-center gap-5 text-sm overflow-x-auto whitespace-nowrap">
-<a href="#cases" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Case Studies</a>
-<a href="#playbooks" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Playbooks</a>
-<a href="#experience" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Experience</a>
-<a href="#process" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Process</a>
-<a href="#contact" class="px-3 py-1.5 rounded-md bg-[#ff6a2b] text-[#0b1526] font-semibold hover:bg-[#ff8a4c] no-underline">Contact</a>
-</div>
-</div>
-</nav>
+  <nav class="sticky top-0 z-40 bg-[#0b1526]/95 backdrop-blur border-b border-[#2a3b57] text-[#f6f4ee]">
+    <div class="wrap flex items-center justify-between gap-4 py-3.5">
+      <a href="#top" class="font-semibold tracking-tight text-white text-base no-underline flex items-center gap-2.5">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#ff6a2b]"></span>
+        Rehan Ahmad
+      </a>
+      <div class="flex items-center gap-5 text-sm overflow-x-auto whitespace-nowrap">
+        <a href="#cases" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Case Studies</a>
+        <a href="#playbooks" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Playbooks</a>
+        <a href="#experience" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Experience</a>
+        <a href="#process" class="text-[#c5ccda] hover:text-[#ff8a4c] no-underline">Process</a>
+        <a href="#contact" class="px-3 py-1.5 rounded-md bg-[#ff6a2b] text-[#0b1526] font-semibold hover:bg-[#ff8a4c] no-underline">Contact</a>
+      </div>
+    </div>
+  </nav>
 
-<header id="top" class="bg-[#0b1526] text-[#f6f4ee] pt-10 pb-10 border-b border-[#2a3b57]">
-<div class="wrap">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-7">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#152642] border border-[#2c4266] text-xs text-[#ff8a4c] font-medium mb-4">
-Amazon Brand Manager &amp; Ads Strategist
-</div>
-<h1 class="text-3xl sm:text-5xl font-bold tracking-tight leading-[1.08] text-white mb-4">
-Amazon Brand Manager &amp; Ads Strategist
-</h1>
-<p class="text-[#c5ccda] text-base sm:text-lg leading-relaxed max-w-2xl mb-6">
-First-person 3P Seller Central and 1P Vendor Central operator across 15+ Amazon brands. In featured US 3P case studies (2026 YTD vs. 2025), I drove $8.5M+ ordered sales, $1.5M+ ad spend, and 210K+ units, pairing catalog, flat file, and NDC compliance fixes with TACoS guardrails instead of vanity ACoS.
-</p>
+  <header id="top" class="bg-[#0b1526] text-[#f6f4ee] pt-10 pb-10 border-b border-[#2a3b57]">
+    <div class="wrap">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#152642] border border-[#2c4266] text-xs text-[#ff8a4c] font-medium mb-4">
+            Amazon Brand Manager &amp; Ads Strategist
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight leading-[1.08] text-white mb-4">
+            Amazon Brand Manager &amp; Ads Strategist
+          </h1>
+          <p class="text-[#c5ccda] text-base sm:text-lg leading-relaxed max-w-2xl mb-6">
+            First-person 3P Seller Central and 1P Vendor Central operator across 15+ Amazon brands. In featured US 3P case studies (2026 YTD vs. 2025), I drove $8.5M+ ordered sales, $1.5M+ ad spend, and 210K+ units, pairing catalog, flat file, and NDC compliance fixes with TACoS guardrails instead of vanity ACoS.
+          </p>
 
-<div class="flex flex-wrap items-center gap-3 mb-6">
-<a href="https://www.linkedin.com/in/rehan-ahmad-9551b21ab" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-md bg-[#ff6a2b] text-[#0b1526] font-semibold text-sm hover:bg-[#ff8a4c] no-underline">
-Connect on LinkedIn
-</a>
-<a href="#playbooks" class="px-5 py-2.5 rounded-md bg-[#162846] text-white font-medium text-sm border border-[#314b75] hover:border-[#ff8a4c] no-underline">
-Explore Playbooks
-</a>
-<button type="button" id="copyEmailBtn" class="px-4 py-2.5 rounded-md bg-transparent text-[#c5ccda] text-sm border border-[#314b75] hover:text-white hover:border-[#ff8a4c] cursor-pointer">
-Copy Email
-</button>
-</div>
+          <div class="flex flex-wrap items-center gap-3 mb-6">
+            <a href="https://www.linkedin.com/in/rehan-ahmad-9551b21ab" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-md bg-[#ff6a2b] text-[#0b1526] font-semibold text-sm hover:bg-[#ff8a4c] no-underline">
+              Connect on LinkedIn
+            </a>
+            <a href="#playbooks" class="px-5 py-2.5 rounded-md bg-[#162846] text-white font-medium text-sm border border-[#314b75] hover:border-[#ff8a4c] no-underline">
+              Explore Playbooks
+            </a>
+            <button type="button" id="copyEmailBtn" class="px-4 py-2.5 rounded-md bg-transparent text-[#c5ccda] text-sm border border-[#314b75] hover:text-white hover:border-[#ff8a4c] cursor-pointer">
+              Copy Email
+            </button>
+          </div>
 
-<div class="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm text-[#9fb0cc]">
-<span>Email: <a href="mailto:rehan.brandmanager@gmail.com" class="text-[#ff8a4c] hover:underline">rehan.brandmanager@gmail.com</a></span>
-<span>Scope: <strong class="text-white font-medium">15+ Brands (3P &amp; 1P)</strong></span>
-</div>
-</div>
+          <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm text-[#9fb0cc]">
+            <span>Email: <a href="mailto:rehan.brandmanager@gmail.com" class="text-[#ff8a4c] hover:underline">rehan.brandmanager@gmail.com</a></span>
+            <span>Scope: <strong class="text-white font-medium">15+ Brands (3P &amp; 1P)</strong></span>
+          </div>
+        </div>
 
-<aside class="lg:col-span-5 bg-white text-[#152238] rounded-xl p-5 border border-[#d8d8d0] shadow-lg">
-<div class="flex items-center justify-between border-b border-[#e5e4dc] pb-3 mb-2">
-<div>
-<p class="text-xs uppercase tracking-wider font-semibold text-[#566176] m-0">2025 vs. 2026 YTD Proof</p>
-<p class="text-xs text-[#566176] m-0">3 Featured US 3P Case Studies</p>
-</div>
-<span class="chip chip-good">Amazon US</span>
-</div>
+        <aside class="lg:col-span-5 bg-white text-[#152238] rounded-xl p-5 border border-[#d8d8d0] shadow-lg">
+          <div class="flex items-center justify-between border-b border-[#e5e4dc] pb-3 mb-2">
+            <div>
+              <p class="text-xs uppercase tracking-wider font-semibold text-[#566176] m-0">2025 vs. 2026 YTD Proof</p>
+              <p class="text-xs text-[#566176] m-0">3 Featured US 3P Case Studies</p>
+            </div>
+            <span class="chip chip-good">Amazon US</span>
+          </div>
 
-<div class="divide-y divide-[#ecebe4]">
-<a href="#cases" data-jump-case="pet" class="flex items-center justify-between py-3.5 hover:bg-[#fff0e8] px-2 -mx-2 rounded-lg no-underline text-[#152238]">
-<div>
-<div class="font-semibold text-sm">Pet &amp; Home Care</div>
-<div class="text-xs text-[#566176]">Ordered sales (4.8x)</div>
-</div>
-<div class="text-right">
-<span class="text-xs text-[#566176] line-through mr-2">$131K</span>
-<span class="text-lg font-bold text-[#b8430e]">$628K</span>
-</div>
-</a>
+          <div class="divide-y divide-[#ecebe4]">
+            <a href="#cases" data-jump-case="pet" class="flex items-center justify-between py-3.5 hover:bg-[#fff0e8] px-2 -mx-2 rounded-lg no-underline text-[#152238]">
+              <div>
+                <div class="font-semibold text-sm">Pet &amp; Home Care</div>
+                <div class="text-xs text-[#566176]">Ordered sales (4.8x)</div>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-[#566176] line-through mr-2">$131K</span>
+                <span class="text-lg font-bold text-[#b8430e]">$628K</span>
+              </div>
+            </a>
 
-<a href="#cases" data-jump-case="electronics" class="flex items-center justify-between py-3.5 hover:bg-[#fff0e8] px-2 -mx-2 rounded-lg no-underline text-[#152238]">
-<div>
-<div class="font-semibold text-sm">Electronics &amp; Accessories</div>
-<div class="text-xs text-[#566176]">TACoS (spend / total sales)</div>
-</div>
-<div class="text-right">
-<span class="text-xs text-[#566176] mr-2">10.51%</span>
-<span class="text-lg font-bold text-[#b8430e]">9.53%</span>
-</div>
-</a>
+            <a href="#cases" data-jump-case="electronics" class="flex items-center justify-between py-3.5 hover:bg-[#fff0e8] px-2 -mx-2 rounded-lg no-underline text-[#152238]">
+              <div>
+                <div class="font-semibold text-sm">Electronics &amp; Accessories</div>
+                <div class="text-xs text-[#566176]">TACoS (spend / total sales)</div>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-[#566176] mr-2">10.51%</span>
+                <span class="text-lg font-bold text-[#b8430e]">9.53%</span>
+              </div>
+            </a>
 
-<a href="#cases" data-jump-case="health" class="flex items-center justify-between py-3.5 hover:bg-[#fff0e8] px-2 -mx-2 rounded-lg no-underline text-[#152238]">
-<div>
-<div class="font-semibold text-sm">Health &amp; Wellness</div>
-<div class="text-xs text-[#566176]">Ordered sales (+71.9%)</div>
-</div>
-<div class="text-right">
-<span class="text-xs text-[#566176] line-through mr-2">$1.56M</span>
-<span class="text-lg font-bold text-[#b8430e]">$2.69M</span>
-</div>
-</a>
-</div>
-</aside>
-</div>
+            <a href="#cases" data-jump-case="health" class="flex items-center justify-between py-3.5 hover:bg-[#fff0e8] px-2 -mx-2 rounded-lg no-underline text-[#152238]">
+              <div>
+                <div class="font-semibold text-sm">Health &amp; Wellness</div>
+                <div class="text-xs text-[#566176]">Ordered sales (+71.9%)</div>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-[#566176] line-through mr-2">$1.56M</span>
+                <span class="text-lg font-bold text-[#b8430e]">$2.69M</span>
+              </div>
+            </a>
+          </div>
+        </aside>
+      </div>
 
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8 pt-6 border-t border-[#2a3b57]">
-<div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
-<div class="text-2xl sm:text-3xl font-bold text-white">15+</div>
-<div class="text-xs text-[#c5ccda] mt-1">Amazon brands worked on</div>
-</div>
-<div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
-<div class="text-2xl sm:text-3xl font-bold text-[#ff8a4c]">$8.5M+</div>
-<div class="text-xs text-[#c5ccda] mt-1">2026 YTD sales (3 case studies)</div>
-</div>
-<div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
-<div class="text-2xl sm:text-3xl font-bold text-white">$1.5M+</div>
-<div class="text-xs text-[#c5ccda] mt-1">2026 YTD ad spend (3 case studies)</div>
-</div>
-<div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
-<div class="text-2xl sm:text-3xl font-bold text-white">210K+</div>
-<div class="text-xs text-[#c5ccda] mt-1">2026 YTD units (3 case studies)</div>
-</div>
-</div>
-</div>
-</header>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8 pt-6 border-t border-[#2a3b57]">
+        <div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-bold text-white">15+</div>
+          <div class="text-xs text-[#c5ccda] mt-1">Amazon brands worked on</div>
+        </div>
+        <div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-bold text-[#ff8a4c]">$8.5M+</div>
+          <div class="text-xs text-[#c5ccda] mt-1">2026 YTD sales (3 case studies)</div>
+        </div>
+        <div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-bold text-white">$1.5M+</div>
+          <div class="text-xs text-[#c5ccda] mt-1">2026 YTD ad spend (3 case studies)</div>
+        </div>
+        <div class="bg-[#112038] border border-[#263a5c] rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-bold text-white">210K+</div>
+          <div class="text-xs text-[#c5ccda] mt-1">2026 YTD units (3 case studies)</div>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<main class="wrap py-12 space-y-16">
-<section id="cases" aria-labelledby="casesHeading">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
-<div>
-<h2 id="casesHeading" class="section-heading text-2xl sm:text-3xl m-0">Case Studies &amp; Proof</h2>
-<p class="text-sm text-[#566176] mt-2 mb-0">
-Featured accounts from a broader 15+ brand track record. Filter by category, toggle the comparison matrix, and inspect trade-offs alongside next-step strategies.
-</p>
-</div>
+  <main class="wrap py-12 space-y-16">
+    <section id="cases" aria-labelledby="casesHeading">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 id="casesHeading" class="section-heading text-2xl sm:text-3xl m-0">Case Studies &amp; Proof</h2>
+          <p class="text-sm text-[#566176] mt-2 mb-0">
+            Featured accounts from a broader 15+ brand track record. Filter by category, toggle the comparison matrix, and inspect trade-offs alongside next-step strategies.
+          </p>
+        </div>
 
-<div class="flex flex-wrap gap-2" role="group" aria-label="Case study filter">
-<button type="button" data-case-filter="all" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-[#0b1526] text-white cursor-pointer">
-All Featured
-</button>
-<button type="button" data-case-filter="pet" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer">
-Pet &amp; Home Care
-</button>
-<button type="button" data-case-filter="electronics" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer">
-Electronics
-</button>
-<button type="button" data-case-filter="health" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer">
-Health &amp; Wellness
-</button>
-<button type="button" id="toggleCompareBtn" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-[#fff0e8] text-[#b8430e] border border-[#ff8a4c] cursor-pointer">
-Comparison Matrix
-</button>
-</div>
-</div>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Case study filter">
+          <button type="button" data-case-filter="all" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-[#0b1526] text-white cursor-pointer">
+            All Featured
+          </button>
+          <button type="button" data-case-filter="pet" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer">
+            Pet &amp; Home Care
+          </button>
+          <button type="button" data-case-filter="electronics" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer">
+            Electronics
+          </button>
+          <button type="button" data-case-filter="health" class="case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer">
+            Health &amp; Wellness
+          </button>
+          <button type="button" id="toggleCompareBtn" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-[#fff0e8] text-[#b8430e] border border-[#ff8a4c] cursor-pointer">
+            Comparison Matrix
+          </button>
+        </div>
+      </div>
 
-<div id="comparisonMatrix" class="hidden bg-white border border-[#d8d8d0] rounded-xl p-5 mb-6 shadow-sm">
-<div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-<h3 class="text-base font-bold text-[#0b1526] m-0">Cross-Category 2026 YTD Comparison</h3>
-<span class="text-xs text-[#566176]">1 Jan to 10 Dec 2026 YTD vs. FY 2025</span>
-</div>
-<div class="overflow-x-auto">
-<table class="w-full min-w-[640px] text-sm border-collapse">
-<thead>
-<tr class="bg-[#0b1526] text-white">
-<th class="py-2.5 px-3 text-left font-medium">Category</th>
-<th class="py-2.5 px-3 text-right font-medium">2025 Sales</th>
-<th class="py-2.5 px-3 text-right font-medium">2026 YTD Sales</th>
-<th class="py-2.5 px-3 text-right font-medium">2026 Ad Spend</th>
-<th class="py-2.5 px-3 text-right font-medium">ACoS Shift</th>
-<th class="py-2.5 px-3 text-right font-medium">TACoS Shift</th>
-<th class="py-2.5 px-3 text-right font-medium">AHR</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-[#e5e4dc]">
-<tr class="hover:bg-[#fff0e8]">
-<td class="py-2.5 px-3 font-semibold">Pet &amp; Home Care</td>
-<td class="py-2.5 px-3 text-right text-[#566176]">$131K</td>
-<td class="py-2.5 px-3 text-right font-semibold text-[#b8430e]">$628K (+378%)</td>
-<td class="py-2.5 px-3 text-right">$141K</td>
-<td class="py-2.5 px-3 text-right"><span class="chip chip-good">49.94% to 36.96%</span></td>
-<td class="py-2.5 px-3 text-right"><span class="chip chip-good">25.73% to 22.37%</span></td>
-<td class="py-2.5 px-3 text-right">464</td>
-</tr>
-<tr class="hover:bg-[#fff0e8]">
-<td class="py-2.5 px-3 font-semibold">Electronics &amp; Accessories</td>
-<td class="py-2.5 px-3 text-right text-[#566176]">$4.55M</td>
-<td class="py-2.5 px-3 text-right font-semibold text-[#b8430e]">$5.23M (+14.8%)</td>
-<td class="py-2.5 px-3 text-right">$498K</td>
-<td class="py-2.5 px-3 text-right"><span class="chip chip-warn">19.44% to 19.98%</span></td>
-<td class="py-2.5 px-3 text-right"><span class="chip chip-good">10.51% to 9.53%</span></td>
-<td class="py-2.5 px-3 text-right">798</td>
-</tr>
-<tr class="hover:bg-[#fff0e8]">
-<td class="py-2.5 px-3 font-semibold">Health &amp; Wellness</td>
-<td class="py-2.5 px-3 text-right text-[#566176]">$1.56M</td>
-<td class="py-2.5 px-3 text-right font-semibold text-[#b8430e]">$2.69M (+71.9%)</td>
-<td class="py-2.5 px-3 text-right">$921K</td>
-<td class="py-2.5 px-3 text-right"><span class="chip chip-good">62.30% to 60.55%</span></td>
-<td class="py-2.5 px-3 text-right"><span class="chip chip-warn">34.03% to 34.26%</span></td>
-<td class="py-2.5 px-3 text-right">1000</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
+      <div id="comparisonMatrix" class="hidden bg-white border border-[#d8d8d0] rounded-xl p-5 mb-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h3 class="text-base font-bold text-[#0b1526] m-0">Cross-Category 2026 YTD Comparison</h3>
+          <span class="text-xs text-[#566176]">1 Jan to 10 Dec 2026 YTD vs. FY 2025</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full min-w-[640px] text-sm border-collapse">
+            <thead>
+              <tr class="bg-[#0b1526] text-white">
+                <th class="py-2.5 px-3 text-left font-medium">Category</th>
+                <th class="py-2.5 px-3 text-right font-medium">2025 Sales</th>
+                <th class="py-2.5 px-3 text-right font-medium">2026 YTD Sales</th>
+                <th class="py-2.5 px-3 text-right font-medium">2026 Ad Spend</th>
+                <th class="py-2.5 px-3 text-right font-medium">ACoS Shift</th>
+                <th class="py-2.5 px-3 text-right font-medium">TACoS Shift</th>
+                <th class="py-2.5 px-3 text-right font-medium">AHR</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#e5e4dc]">
+              <tr class="hover:bg-[#fff0e8]">
+                <td class="py-2.5 px-3 font-semibold">Pet &amp; Home Care</td>
+                <td class="py-2.5 px-3 text-right text-[#566176]">$131K</td>
+                <td class="py-2.5 px-3 text-right font-semibold text-[#b8430e]">$628K (+378%)</td>
+                <td class="py-2.5 px-3 text-right">$141K</td>
+                <td class="py-2.5 px-3 text-right"><span class="chip chip-good">49.94% to 36.96%</span></td>
+                <td class="py-2.5 px-3 text-right"><span class="chip chip-good">25.73% to 22.37%</span></td>
+                <td class="py-2.5 px-3 text-right">464</td>
+              </tr>
+              <tr class="hover:bg-[#fff0e8]">
+                <td class="py-2.5 px-3 font-semibold">Electronics &amp; Accessories</td>
+                <td class="py-2.5 px-3 text-right text-[#566176]">$4.55M</td>
+                <td class="py-2.5 px-3 text-right font-semibold text-[#b8430e]">$5.23M (+14.8%)</td>
+                <td class="py-2.5 px-3 text-right">$498K</td>
+                <td class="py-2.5 px-3 text-right"><span class="chip chip-warn">19.44% to 19.98%</span></td>
+                <td class="py-2.5 px-3 text-right"><span class="chip chip-good">10.51% to 9.53%</span></td>
+                <td class="py-2.5 px-3 text-right">798</td>
+              </tr>
+              <tr class="hover:bg-[#fff0e8]">
+                <td class="py-2.5 px-3 font-semibold">Health &amp; Wellness</td>
+                <td class="py-2.5 px-3 text-right text-[#566176]">$1.56M</td>
+                <td class="py-2.5 px-3 text-right font-semibold text-[#b8430e]">$2.69M (+71.9%)</td>
+                <td class="py-2.5 px-3 text-right">$921K</td>
+                <td class="py-2.5 px-3 text-right"><span class="chip chip-good">62.30% to 60.55%</span></td>
+                <td class="py-2.5 px-3 text-right"><span class="chip chip-warn">34.03% to 34.26%</span></td>
+                <td class="py-2.5 px-3 text-right">1000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-6">
-<div class="bg-white border border-[#d8d8d0] rounded-xl p-5">
-<div class="flex items-center justify-between mb-3">
-<h3 class="text-sm font-bold text-[#0b1526] m-0">Sales Growth: FY 2025 vs. 2026 YTD ($M)</h3>
-<div class="flex items-center gap-3 text-xs text-[#566176]">
-<span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#66728a] inline-block"></i>2025</span>
-<span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#ff6a2b] inline-block"></i>2026 YTD</span>
-</div>
-</div>
-<svg viewBox="0 0 520 210" class="w-full h-auto" role="img" aria-label="Sales growth comparison chart">
-<line x1="56" y1="170" x2="496" y2="170" stroke="#d8d8d0" stroke-width="1.5"/>
-<line x1="56" y1="122" x2="496" y2="122" stroke="#ecebe4" stroke-dasharray="4 4"/>
-<line x1="56" y1="74" x2="496" y2="74" stroke="#ecebe4" stroke-dasharray="4 4"/>
-<line x1="56" y1="26" x2="496" y2="26" stroke="#ecebe4" stroke-dasharray="4 4"/>
-<text x="48" y="174" text-anchor="end" font-size="11" fill="#566176">$0</text>
-<text x="48" y="126" text-anchor="end" font-size="11" fill="#566176">$2M</text>
-<text x="48" y="78" text-anchor="end" font-size="11" fill="#566176">$4M</text>
-<text x="48" y="30" text-anchor="end" font-size="11" fill="#566176">$6M</text>
-<rect x="86" y="166.9" width="32" height="3.1" rx="3" fill="#66728a"/>
-<rect x="122" y="154.9" width="32" height="15.1" rx="3" fill="#ff6a2b"/>
-<text x="120" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Pet &amp; Home</text>
-<text x="138" y="149" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">$0.63M</text>
-<rect x="228" y="60.8" width="32" height="109.2" rx="3" fill="#66728a"/>
-<rect x="264" y="44.5" width="32" height="125.5" rx="3" fill="#ff6a2b"/>
-<text x="262" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Electronics</text>
-<text x="280" y="39" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">$5.23M</text>
-<rect x="370" y="132.6" width="32" height="37.4" rx="3" fill="#66728a"/>
-<rect x="406" y="105.4" width="32" height="64.6" rx="3" fill="#ff6a2b"/>
-<text x="404" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Health</text>
-<text x="422" y="99" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">$2.69M</text>
-</svg>
-</div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-6">
+        <div class="bg-white border border-[#d8d8d0] rounded-xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold text-[#0b1526] m-0">Sales Growth: FY 2025 vs. 2026 YTD ($M)</h3>
+            <div class="flex items-center gap-3 text-xs text-[#566176]">
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#66728a] inline-block"></i>2025</span>
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#ff6a2b] inline-block"></i>2026 YTD</span>
+            </div>
+          </div>
+          <svg viewBox="0 0 520 210" class="w-full h-auto" role="img" aria-label="Sales growth comparison chart">
+            <line x1="56" y1="170" x2="496" y2="170" stroke="#d8d8d0" stroke-width="1.5"/>
+            <line x1="56" y1="122" x2="496" y2="122" stroke="#ecebe4" stroke-dasharray="4 4"/>
+            <line x1="56" y1="74" x2="496" y2="74" stroke="#ecebe4" stroke-dasharray="4 4"/>
+            <line x1="56" y1="26" x2="496" y2="26" stroke="#ecebe4" stroke-dasharray="4 4"/>
+            <text x="48" y="174" text-anchor="end" font-size="11" fill="#566176">$0</text>
+            <text x="48" y="126" text-anchor="end" font-size="11" fill="#566176">$2M</text>
+            <text x="48" y="78" text-anchor="end" font-size="11" fill="#566176">$4M</text>
+            <text x="48" y="30" text-anchor="end" font-size="11" fill="#566176">$6M</text>
+            <rect x="86" y="166.9" width="32" height="3.1" rx="3" fill="#66728a"/>
+            <rect x="122" y="154.9" width="32" height="15.1" rx="3" fill="#ff6a2b"/>
+            <text x="120" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Pet &amp; Home</text>
+            <text x="138" y="149" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">$0.63M</text>
+            <rect x="228" y="60.8" width="32" height="109.2" rx="3" fill="#66728a"/>
+            <rect x="264" y="44.5" width="32" height="125.5" rx="3" fill="#ff6a2b"/>
+            <text x="262" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Electronics</text>
+            <text x="280" y="39" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">$5.23M</text>
+            <rect x="370" y="132.6" width="32" height="37.4" rx="3" fill="#66728a"/>
+            <rect x="406" y="105.4" width="32" height="64.6" rx="3" fill="#ff6a2b"/>
+            <text x="404" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Health</text>
+            <text x="422" y="99" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">$2.69M</text>
+          </svg>
+        </div>
 
-<div class="bg-white border border-[#d8d8d0] rounded-xl p-5">
-<div class="flex items-center justify-between mb-3">
-<h3 class="text-sm font-bold text-[#0b1526] m-0">TACoS Movement: 2025 vs. 2026 YTD (%)</h3>
-<div class="flex items-center gap-3 text-xs text-[#566176]">
-<span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#0b1526] inline-block"></i>2025</span>
-<span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#0f5a4b] inline-block"></i>2026 YTD</span>
-</div>
-</div>
-<svg viewBox="0 0 520 210" class="w-full h-auto" role="img" aria-label="TACoS comparison chart">
-<line x1="56" y1="170" x2="496" y2="170" stroke="#d8d8d0" stroke-width="1.5"/>
-<line x1="56" y1="122" x2="496" y2="122" stroke="#ecebe4" stroke-dasharray="4 4"/>
-<line x1="56" y1="74" x2="496" y2="74" stroke="#ecebe4" stroke-dasharray="4 4"/>
-<line x1="56" y1="26" x2="496" y2="26" stroke="#ecebe4" stroke-dasharray="4 4"/>
-<text x="48" y="174" text-anchor="end" font-size="11" fill="#566176">0%</text>
-<text x="48" y="126" text-anchor="end" font-size="11" fill="#566176">15%</text>
-<text x="48" y="78" text-anchor="end" font-size="11" fill="#566176">30%</text>
-<text x="48" y="30" text-anchor="end" font-size="11" fill="#566176">45%</text>
-<rect x="86" y="87.7" width="32" height="82.3" rx="3" fill="#0b1526"/>
-<rect x="122" y="98.4" width="32" height="71.6" rx="3" fill="#0f5a4b"/>
-<text x="120" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Pet &amp; Home</text>
-<text x="138" y="93" text-anchor="middle" font-size="10" fill="#0f5a4b" font-weight="700">22.37%</text>
-<rect x="228" y="136.4" width="32" height="33.6" rx="3" fill="#0b1526"/>
-<rect x="264" y="139.5" width="32" height="30.5" rx="3" fill="#0f5a4b"/>
-<text x="262" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Electronics</text>
-<text x="280" y="134" text-anchor="middle" font-size="10" fill="#0f5a4b" font-weight="700">9.53%</text>
-<rect x="370" y="61.1" width="32" height="108.9" rx="3" fill="#0b1526"/>
-<rect x="406" y="60.4" width="32" height="109.6" rx="3" fill="#b8430e"/>
-<text x="404" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Health</text>
-<text x="422" y="55" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">34.26%</text>
-</svg>
-</div>
-</div>
+        <div class="bg-white border border-[#d8d8d0] rounded-xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold text-[#0b1526] m-0">TACoS Movement: 2025 vs. 2026 YTD (%)</h3>
+            <div class="flex items-center gap-3 text-xs text-[#566176]">
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#0b1526] inline-block"></i>2025</span>
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-sm bg-[#0f5a4b] inline-block"></i>2026 YTD</span>
+            </div>
+          </div>
+          <svg viewBox="0 0 520 210" class="w-full h-auto" role="img" aria-label="TACoS comparison chart">
+            <line x1="56" y1="170" x2="496" y2="170" stroke="#d8d8d0" stroke-width="1.5"/>
+            <line x1="56" y1="122" x2="496" y2="122" stroke="#ecebe4" stroke-dasharray="4 4"/>
+            <line x1="56" y1="74" x2="496" y2="74" stroke="#ecebe4" stroke-dasharray="4 4"/>
+            <line x1="56" y1="26" x2="496" y2="26" stroke="#ecebe4" stroke-dasharray="4 4"/>
+            <text x="48" y="174" text-anchor="end" font-size="11" fill="#566176">0%</text>
+            <text x="48" y="126" text-anchor="end" font-size="11" fill="#566176">15%</text>
+            <text x="48" y="78" text-anchor="end" font-size="11" fill="#566176">30%</text>
+            <text x="48" y="30" text-anchor="end" font-size="11" fill="#566176">45%</text>
+            <rect x="86" y="87.7" width="32" height="82.3" rx="3" fill="#0b1526"/>
+            <rect x="122" y="98.4" width="32" height="71.6" rx="3" fill="#0f5a4b"/>
+            <text x="120" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Pet &amp; Home</text>
+            <text x="138" y="93" text-anchor="middle" font-size="10" fill="#0f5a4b" font-weight="700">22.37%</text>
+            <rect x="228" y="136.4" width="32" height="33.6" rx="3" fill="#0b1526"/>
+            <rect x="264" y="139.5" width="32" height="30.5" rx="3" fill="#0f5a4b"/>
+            <text x="262" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Electronics</text>
+            <text x="280" y="134" text-anchor="middle" font-size="10" fill="#0f5a4b" font-weight="700">9.53%</text>
+            <rect x="370" y="61.1" width="32" height="108.9" rx="3" fill="#0b1526"/>
+            <rect x="406" y="60.4" width="32" height="109.6" rx="3" fill="#b8430e"/>
+            <text x="404" y="192" text-anchor="middle" font-size="11" fill="#152238" font-weight="600">Health</text>
+            <text x="422" y="55" text-anchor="middle" font-size="10" fill="#b8430e" font-weight="700">34.26%</text>
+          </svg>
+        </div>
+      </div>
 
-<div class="space-y-4" id="caseCards">
-<details class="case-card bg-white border border-[#d8d8d0] rounded-xl overflow-hidden" data-category="pet" id="case-pet" open>
-<summary class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center p-5 cursor-pointer list-none hover:bg-[#fff0e8]">
-<div class="col-span-2 md:col-span-2">
-<div class="font-bold text-lg text-[#0b1526]">Pet &amp; Home Care</div>
-<div class="text-xs text-[#566176]">3P Seller Central (FY 2025 vs. 1 Jan to 10 Dec 2026)</div>
-</div>
-<div>
-<div class="text-xl font-bold text-[#b8430e]">4.8x</div>
-<div class="text-xs text-[#566176]">Sales ($131K to $628K)</div>
-</div>
-<div>
-<div class="text-xl font-bold text-[#0f5a4b]">36.96%</div>
-<div class="text-xs text-[#566176]">ACoS (from 49.94%)</div>
-</div>
-<div class="text-right">
-<span class="chip chip-good">AHR 464</span>
-</div>
-</summary>
-<div class="p-6 border-t border-[#e5e4dc] space-y-5">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-relaxed">
-<div>
-<h4 class="font-bold text-[#0b1526] mb-1.5">Challenge &amp; Actions</h4>
-<p class="text-[#152238] mt-0">In 2025, ads cost $0.50 per $1.00 of ad-attributed sales, with one broad campaign taking 22% of spend at 57.2% ACoS and the hero child ASIN split across parents.</p>
-<ul class="list-disc pl-5 space-y-1 text-[#152238] m-0">
-<li>Improved broad match from 57.2% to 38.0% ACoS and phrase catch-all from 40.2% to 32.0%.</li>
-<li>Unified parent/child structure and scaled newer child ASINs to 26% of 2026 sales.</li>
-<li>Expanded Sponsored Brands from ~$130 to $2.7K at 35.8% ACoS.</li>
-</ul>
-</div>
-<div class="overflow-x-auto">
-<table class="w-full text-sm border-collapse">
-<thead>
-<tr class="bg-[#0b1526] text-white">
-<th class="py-2 px-3 text-left">Metric</th>
-<th class="py-2 px-3 text-right">2025 FY</th>
-<th class="py-2 px-3 text-right">2026 YTD</th>
-<th class="py-2 px-3 text-right">Delta</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-[#e5e4dc]">
-<tr><td class="py-1.5 px-3">Ordered Sales</td><td class="py-1.5 px-3 text-right text-[#566176]">$131K</td><td class="py-1.5 px-3 text-right font-semibold">$628K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+378%</span></td></tr>
-<tr><td class="py-1.5 px-3">Units Ordered</td><td class="py-1.5 px-3 text-right text-[#566176]">5.6K</td><td class="py-1.5 px-3 text-right font-semibold">23.8K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+326%</span></td></tr>
-<tr><td class="py-1.5 px-3">Ad Spend</td><td class="py-1.5 px-3 text-right text-[#566176]">$34K</td><td class="py-1.5 px-3 text-right font-semibold">$141K</td><td class="py-1.5 px-3 text-right"><span class="chip">+316%</span></td></tr>
-<tr><td class="py-1.5 px-3">ACoS / ROAS</td><td class="py-1.5 px-3 text-right text-[#566176]">49.94% / 2.00</td><td class="py-1.5 px-3 text-right font-semibold">36.96% / 2.71</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-12.98 pts</span></td></tr>
-<tr><td class="py-1.5 px-3">TACoS / CPC</td><td class="py-1.5 px-3 text-right text-[#566176]">25.73% / $1.88</td><td class="py-1.5 px-3 text-right font-semibold">22.37% / $1.73</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-3.36 pts</span></td></tr>
-</tbody>
-</table>
-</div>
-</div>
+      <div class="space-y-4" id="caseCards">
+        <details class="case-card bg-white border border-[#d8d8d0] rounded-xl overflow-hidden" data-category="pet" id="case-pet" open>
+          <summary class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center p-5 cursor-pointer list-none hover:bg-[#fff0e8]">
+            <div class="col-span-2 md:col-span-2">
+              <div class="font-bold text-lg text-[#0b1526]">Pet &amp; Home Care</div>
+              <div class="text-xs text-[#566176]">3P Seller Central (FY 2025 vs. 1 Jan to 10 Dec 2026)</div>
+            </div>
+            <div>
+              <div class="text-xl font-bold text-[#b8430e]">4.8x</div>
+              <div class="text-xs text-[#566176]">Sales ($131K to $628K)</div>
+            </div>
+            <div>
+              <div class="text-xl font-bold text-[#0f5a4b]">36.96%</div>
+              <div class="text-xs text-[#566176]">ACoS (from 49.94%)</div>
+            </div>
+            <div class="text-right">
+              <span class="chip chip-good">AHR 464</span>
+            </div>
+          </summary>
+          <div class="p-6 border-t border-[#e5e4dc] space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-relaxed">
+              <div>
+                <h4 class="font-bold text-[#0b1526] mb-1.5">Challenge &amp; Actions</h4>
+                <p class="text-[#152238] mt-0">In 2025, ads cost $0.50 per $1.00 of ad-attributed sales, with one broad campaign taking 22% of spend at 57.2% ACoS and the hero child ASIN split across parents.</p>
+                <ul class="list-disc pl-5 space-y-1 text-[#152238] m-0">
+                  <li>Improved broad match from 57.2% to 38.0% ACoS and phrase catch-all from 40.2% to 32.0%.</li>
+                  <li>Unified parent/child structure and scaled newer child ASINs to 26% of 2026 sales.</li>
+                  <li>Expanded Sponsored Brands from ~$130 to $2.7K at 35.8% ACoS.</li>
+                </ul>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm border-collapse">
+                  <thead>
+                    <tr class="bg-[#0b1526] text-white">
+                      <th class="py-2 px-3 text-left">Metric</th>
+                      <th class="py-2 px-3 text-right">2025 FY</th>
+                      <th class="py-2 px-3 text-right">2026 YTD</th>
+                      <th class="py-2 px-3 text-right">Delta</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#e5e4dc]">
+                    <tr><td class="py-1.5 px-3">Ordered Sales</td><td class="py-1.5 px-3 text-right text-[#566176]">$131K</td><td class="py-1.5 px-3 text-right font-semibold">$628K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+378%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">Units Ordered</td><td class="py-1.5 px-3 text-right text-[#566176]">5.6K</td><td class="py-1.5 px-3 text-right font-semibold">23.8K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+326%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">Ad Spend</td><td class="py-1.5 px-3 text-right text-[#566176]">$34K</td><td class="py-1.5 px-3 text-right font-semibold">$141K</td><td class="py-1.5 px-3 text-right"><span class="chip">+316%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">ACoS / ROAS</td><td class="py-1.5 px-3 text-right text-[#566176]">49.94% / 2.00</td><td class="py-1.5 px-3 text-right font-semibold">36.96% / 2.71</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-12.98 pts</span></td></tr>
+                    <tr><td class="py-1.5 px-3">TACoS / CPC</td><td class="py-1.5 px-3 text-right text-[#566176]">25.73% / $1.88</td><td class="py-1.5 px-3 text-right font-semibold">22.37% / $1.73</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-3.36 pts</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
 
-<div class="bg-[#fff7f2] border border-[#f2cbb6] border-l-4 border-l-[#ff6a2b] rounded-lg p-4 text-sm">
-<strong class="text-[#0b1526]">Lesson Learned &amp; Next Strategy (Post-June 2026 Peak Decline):</strong>
-<span class="text-[#152238]">Sales peaked in June 2026 and softened afterward. Next strategy: run a search-term and seasonal rank refresh on core keywords, pair Sponsored Brands video with restocked variations, and guard the 22.37% TACoS floor before raising bids.</span>
-</div>
+            <div class="bg-[#fff7f2] border border-[#f2cbb6] border-l-4 border-l-[#ff6a2b] rounded-lg p-4 text-sm">
+              <strong class="text-[#0b1526]">Lesson Learned &amp; Next Strategy (Post-June 2026 Peak Decline):</strong>
+              <span class="text-[#152238]">Sales peaked in June 2026 and softened afterward. Next strategy: run a search-term and seasonal rank refresh on core keywords, pair Sponsored Brands video with restocked variations, and guard the 22.37% TACoS floor before raising bids.</span>
+            </div>
 
-<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<figure class="m-0">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/pet-sales-2026.png" data-caption="Pet &amp; Home Care: 2026 YTD Sales ($628K)">
                   <img src="images/pet-sales-2026.png" alt="Pet 2026 YTD sales" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/pet-sales-2026.png</span>
-                <button type="button" class="shot-btn empty" data-src="pet-sales-2026.png" data-caption="Pet &amp; Home Care: 2026 YTD Sales ($628K)">
-                  <img src="pet-sales-2026.png" alt="Pet 2026 YTD sales" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">pet-sales-2026.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">2026 YTD Business Report</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">2026 YTD Business Report</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/pet-sales-2025.png" data-caption="Pet &amp; Home Care: 2025 Sales ($131K)">
                   <img src="images/pet-sales-2025.png" alt="Pet 2025 sales" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/pet-sales-2025.png</span>
-                <button type="button" class="shot-btn empty" data-src="pet-sales-2025.png" data-caption="Pet &amp; Home Care: 2025 Sales ($131K)">
-                  <img src="pet-sales-2025.png" alt="Pet 2025 sales" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">pet-sales-2025.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">2025 Baseline Report</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">2025 Baseline Report</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/pet-performance-over-time.png" data-caption="Pet &amp; Home Care: Performance Over Time">
                   <img src="images/pet-performance-over-time.png" alt="Pet performance over time" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/pet-performance-over-time.png</span>
-                <button type="button" class="shot-btn empty" data-src="pet-performance-over-time.png" data-caption="Pet &amp; Home Care: Performance Over Time">
-                  <img src="pet-performance-over-time.png" alt="Pet performance over time" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">pet-performance-over-time.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">Performance Over Time</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">Performance Over Time</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/pet-account-health.png" data-caption="Pet &amp; Home Care: Account Health (464)">
                   <img src="images/pet-account-health.png" alt="Pet account health" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/pet-account-health.png</span>
-                <button type="button" class="shot-btn empty" data-src="pet-account-health.png" data-caption="Pet &amp; Home Care: Account Health (464)">
-                  <img src="pet-account-health.png" alt="Pet account health" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">pet-account-health.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">Account Health (464)</figcaption>
-</figure>
-</div>
-</div>
-</details>
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">Account Health (464)</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
 
-<details class="case-card bg-white border border-[#d8d8d0] rounded-xl overflow-hidden" data-category="electronics" id="case-electronics">
-<summary class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center p-5 cursor-pointer list-none hover:bg-[#fff0e8]">
-<div class="col-span-2 md:col-span-2">
-<div class="font-bold text-lg text-[#0b1526]">Electronics &amp; Accessories</div>
-<div class="text-xs text-[#566176]">3P Seller Central (FY 2025 vs. 1 Jan to 10 Dec 2026)</div>
-</div>
-<div>
-<div class="text-xl font-bold text-[#b8430e]">$5.23M</div>
-<div class="text-xs text-[#566176]">2026 YTD (+14.8%)</div>
-</div>
-<div>
-<div class="text-xl font-bold text-[#0f5a4b]">9.53%</div>
-<div class="text-xs text-[#566176]">TACoS (from 10.51%)</div>
-</div>
-<div class="text-right">
-<span class="chip chip-good">Buy Box 90.1%</span>
-</div>
-</summary>
-<div class="p-6 border-t border-[#e5e4dc] space-y-5">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-relaxed">
-<div>
-<h4 class="font-bold text-[#0b1526] mb-1.5">Challenge &amp; Actions</h4>
-<p class="text-[#152238] mt-0">High-volume catalog facing ~54% Featured Offer share in Nov 2025, 273 active campaigns, and 29.1% Exact match ACoS.</p>
-<ul class="list-disc pl-5 space-y-1 text-[#152238] m-0">
-<li>Recovered Featured Offer share to 90.1% in Nov 2026 (85% to 91% since Feb 2026).</li>
-<li>Consolidated active campaigns from 273 to 148; cut Exact ACoS from 29.1% to 19.7%.</li>
-<li>Lifted average sales per order item from $59.10 to $86.40 (+46.2%).</li>
-</ul>
-</div>
-<div class="overflow-x-auto">
-<table class="w-full text-sm border-collapse">
-<thead>
-<tr class="bg-[#0b1526] text-white">
-<th class="py-2 px-3 text-left">Metric</th>
-<th class="py-2 px-3 text-right">2025 FY</th>
-<th class="py-2 px-3 text-right">2026 YTD</th>
-<th class="py-2 px-3 text-right">Delta</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-[#e5e4dc]">
-<tr><td class="py-1.5 px-3">Ordered Sales</td><td class="py-1.5 px-3 text-right text-[#566176]">$4.55M</td><td class="py-1.5 px-3 text-right font-semibold">$5.23M</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+14.8%</span></td></tr>
-<tr><td class="py-1.5 px-3">Units Ordered</td><td class="py-1.5 px-3 text-right text-[#566176]">94.6K</td><td class="py-1.5 px-3 text-right font-semibold">75.9K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-bad">-19.8%</span></td></tr>
-<tr><td class="py-1.5 px-3">Ad Spend</td><td class="py-1.5 px-3 text-right text-[#566176]">$479K</td><td class="py-1.5 px-3 text-right font-semibold">$498K</td><td class="py-1.5 px-3 text-right"><span class="chip">+4.1%</span></td></tr>
-<tr><td class="py-1.5 px-3">ACoS / ROAS</td><td class="py-1.5 px-3 text-right text-[#566176]">19.44% / 5.14</td><td class="py-1.5 px-3 text-right font-semibold">19.98% / 5.00</td><td class="py-1.5 px-3 text-right"><span class="chip chip-warn">+0.54 pts</span></td></tr>
-<tr><td class="py-1.5 px-3">TACoS / CPC</td><td class="py-1.5 px-3 text-right text-[#566176]">10.51% / $1.03</td><td class="py-1.5 px-3 text-right font-semibold">9.53% / $1.26</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-0.98 pts</span></td></tr>
-</tbody>
-</table>
-</div>
-</div>
+        <details class="case-card bg-white border border-[#d8d8d0] rounded-xl overflow-hidden" data-category="electronics" id="case-electronics">
+          <summary class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center p-5 cursor-pointer list-none hover:bg-[#fff0e8]">
+            <div class="col-span-2 md:col-span-2">
+              <div class="font-bold text-lg text-[#0b1526]">Electronics &amp; Accessories</div>
+              <div class="text-xs text-[#566176]">3P Seller Central (FY 2025 vs. 1 Jan to 10 Dec 2026)</div>
+            </div>
+            <div>
+              <div class="text-xl font-bold text-[#b8430e]">$5.23M</div>
+              <div class="text-xs text-[#566176]">2026 YTD (+14.8%)</div>
+            </div>
+            <div>
+              <div class="text-xl font-bold text-[#0f5a4b]">9.53%</div>
+              <div class="text-xs text-[#566176]">TACoS (from 10.51%)</div>
+            </div>
+            <div class="text-right">
+              <span class="chip chip-good">Buy Box 90.1%</span>
+            </div>
+          </summary>
+          <div class="p-6 border-t border-[#e5e4dc] space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-relaxed">
+              <div>
+                <h4 class="font-bold text-[#0b1526] mb-1.5">Challenge &amp; Actions</h4>
+                <p class="text-[#152238] mt-0">High-volume catalog facing ~54% Featured Offer share in Nov 2025, 273 active campaigns, and 29.1% Exact match ACoS.</p>
+                <ul class="list-disc pl-5 space-y-1 text-[#152238] m-0">
+                  <li>Recovered Featured Offer share to 90.1% in Nov 2026 (85% to 91% since Feb 2026).</li>
+                  <li>Consolidated active campaigns from 273 to 148; cut Exact ACoS from 29.1% to 19.7%.</li>
+                  <li>Lifted average sales per order item from $59.10 to $86.40 (+46.2%).</li>
+                </ul>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm border-collapse">
+                  <thead>
+                    <tr class="bg-[#0b1526] text-white">
+                      <th class="py-2 px-3 text-left">Metric</th>
+                      <th class="py-2 px-3 text-right">2025 FY</th>
+                      <th class="py-2 px-3 text-right">2026 YTD</th>
+                      <th class="py-2 px-3 text-right">Delta</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#e5e4dc]">
+                    <tr><td class="py-1.5 px-3">Ordered Sales</td><td class="py-1.5 px-3 text-right text-[#566176]">$4.55M</td><td class="py-1.5 px-3 text-right font-semibold">$5.23M</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+14.8%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">Units Ordered</td><td class="py-1.5 px-3 text-right text-[#566176]">94.6K</td><td class="py-1.5 px-3 text-right font-semibold">75.9K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-bad">-19.8%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">Ad Spend</td><td class="py-1.5 px-3 text-right text-[#566176]">$479K</td><td class="py-1.5 px-3 text-right font-semibold">$498K</td><td class="py-1.5 px-3 text-right"><span class="chip">+4.1%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">ACoS / ROAS</td><td class="py-1.5 px-3 text-right text-[#566176]">19.44% / 5.14</td><td class="py-1.5 px-3 text-right font-semibold">19.98% / 5.00</td><td class="py-1.5 px-3 text-right"><span class="chip chip-warn">+0.54 pts</span></td></tr>
+                    <tr><td class="py-1.5 px-3">TACoS / CPC</td><td class="py-1.5 px-3 text-right text-[#566176]">10.51% / $1.03</td><td class="py-1.5 px-3 text-right font-semibold">9.53% / $1.26</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-0.98 pts</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
 
-<div class="bg-[#fff7f2] border border-[#f2cbb6] border-l-4 border-l-[#ff6a2b] rounded-lg p-4 text-sm space-y-1">
-<div><strong class="text-[#0b1526]">Lesson Learned &amp; Next Strategy (ACoS +0.54 pts, CPC +22.9%, Units -19.8%):</strong> <span class="text-[#152238]">Higher ticket items lifted revenue while auction inflation pushed CPC up 22.9%. Next strategy: isolate high-AOV SKUs into dedicated bid tiers, apply stricter click-to-order bleeders on broad discovery, and defend contribution profit over unit volume.</span></div>
-<div><strong class="text-[#0b1526]">Traffic Recovery (Nov 2026 Page Views -54% YoY):</strong> <span class="text-[#152238]">Audit organic keyword ranking drops, refresh secondary images and comparison charts, and re-seed Sponsored Display remarketing on top-converting ASINs.</span></div>
-</div>
+            <div class="bg-[#fff7f2] border border-[#f2cbb6] border-l-4 border-l-[#ff6a2b] rounded-lg p-4 text-sm space-y-1">
+              <div><strong class="text-[#0b1526]">Lesson Learned &amp; Next Strategy (ACoS +0.54 pts, CPC +22.9%, Units -19.8%):</strong> <span class="text-[#152238]">Higher ticket items lifted revenue while auction inflation pushed CPC up 22.9%. Next strategy: isolate high-AOV SKUs into dedicated bid tiers, apply stricter click-to-order bleeders on broad discovery, and defend contribution profit over unit volume.</span></div>
+              <div><strong class="text-[#0b1526]">Traffic Recovery (Nov 2026 Page Views -54% YoY):</strong> <span class="text-[#152238]">Audit organic keyword ranking drops, refresh secondary images and comparison charts, and re-seed Sponsored Display remarketing on top-converting ASINs.</span></div>
+            </div>
 
-<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<figure class="m-0">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/electronics-sales-2026.png" data-caption="Electronics: 2026 YTD Sales ($5.23M)">
                   <img src="images/electronics-sales-2026.png" alt="Electronics 2026 YTD sales" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/electronics-sales-2026.png</span>
-                <button type="button" class="shot-btn empty" data-src="electronics-sales-2026.png" data-caption="Electronics: 2026 YTD Sales ($5.23M)">
-                  <img src="electronics-sales-2026.png" alt="Electronics 2026 YTD sales" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">electronics-sales-2026.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">2026 YTD Business Report</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">2026 YTD Business Report</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/electronics-sales-2025.png" data-caption="Electronics: 2025 Sales ($4.55M)">
                   <img src="images/electronics-sales-2025.png" alt="Electronics 2025 sales" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/electronics-sales-2025.png</span>
-                <button type="button" class="shot-btn empty" data-src="electronics-sales-2025.png" data-caption="Electronics: 2025 Sales ($4.55M)">
-                  <img src="electronics-sales-2025.png" alt="Electronics 2025 sales" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">electronics-sales-2025.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">2025 Baseline Report</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">2025 Baseline Report</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/electronics-performance-over-time.png" data-caption="Electronics: Performance Over Time">
                   <img src="images/electronics-performance-over-time.png" alt="Electronics performance over time" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/electronics-performance-over-time.png</span>
-                <button type="button" class="shot-btn empty" data-src="electronics-performance-over-time.png" data-caption="Electronics: Performance Over Time">
-                  <img src="electronics-performance-over-time.png" alt="Electronics performance over time" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">electronics-performance-over-time.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">Performance Over Time</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">Performance Over Time</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/electronics-account-health.png" data-caption="Electronics: Account Health (798)">
                   <img src="images/electronics-account-health.png" alt="Electronics account health" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/electronics-account-health.png</span>
-                <button type="button" class="shot-btn empty" data-src="electronics-account-health.png" data-caption="Electronics: Account Health (798)">
-                  <img src="electronics-account-health.png" alt="Electronics account health" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">electronics-account-health.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">Account Health (798)</figcaption>
-</figure>
-</div>
-</div>
-</details>
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">Account Health (798)</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
 
-<details class="case-card bg-white border border-[#d8d8d0] rounded-xl overflow-hidden" data-category="health" id="case-health">
-<summary class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center p-5 cursor-pointer list-none hover:bg-[#fff0e8]">
-<div class="col-span-2 md:col-span-2">
-<div class="font-bold text-lg text-[#0b1526]">Health &amp; Wellness</div>
-<div class="text-xs text-[#566176]">3P Seller Central (FY 2025 vs. 2026 YTD)</div>
-</div>
-<div>
-<div class="text-xl font-bold text-[#b8430e]">+71.9%</div>
-<div class="text-xs text-[#566176]">Sales ($1.56M to $2.69M)</div>
-</div>
-<div>
-<div class="text-xl font-bold text-[#0f5a4b]">+121%</div>
-<div class="text-xs text-[#566176]">New-to-brand orders</div>
-</div>
-<div class="text-right">
-<span class="chip chip-good">AHR 1000</span>
-</div>
-</summary>
-<div class="p-6 border-t border-[#e5e4dc] space-y-5">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-relaxed">
-<div>
-<h4 class="font-bold text-[#0b1526] mb-1.5">Challenge &amp; Actions</h4>
-<p class="text-[#152238] mt-0">Growth-led catalog starting at 62.30% ACoS with 72% of revenue concentrated in the top 10 child ASINs.</p>
-<ul class="list-disc pl-5 space-y-1 text-[#152238] m-0">
-<li>Broadened catalog base: top 10 ASIN share dropped from 72% to 57%; newer ASINs added 27% of sales.</li>
-<li>Shifted Sponsored Brands share from 19% to 28% while improving ACoS from 60.7% to 58.1%.</li>
-<li>Held Buy Box above 98.5% across periods and scaled NTB orders from 7.3K to 16K.</li>
-</ul>
-</div>
-<div class="overflow-x-auto">
-<table class="w-full text-sm border-collapse">
-<thead>
-<tr class="bg-[#0b1526] text-white">
-<th class="py-2 px-3 text-left">Metric</th>
-<th class="py-2 px-3 text-right">2025 FY</th>
-<th class="py-2 px-3 text-right">2026 YTD</th>
-<th class="py-2 px-3 text-right">Delta</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-[#e5e4dc]">
-<tr><td class="py-1.5 px-3">Ordered Sales</td><td class="py-1.5 px-3 text-right text-[#566176]">$1.56M</td><td class="py-1.5 px-3 text-right font-semibold">$2.69M</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+71.9%</span></td></tr>
-<tr><td class="py-1.5 px-3">Units Ordered</td><td class="py-1.5 px-3 text-right text-[#566176]">74.1K</td><td class="py-1.5 px-3 text-right font-semibold">111K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+50.1%</span></td></tr>
-<tr><td class="py-1.5 px-3">Ad Spend</td><td class="py-1.5 px-3 text-right text-[#566176]">$532K</td><td class="py-1.5 px-3 text-right font-semibold">$921K</td><td class="py-1.5 px-3 text-right"><span class="chip">+73.1%</span></td></tr>
-<tr><td class="py-1.5 px-3">ACoS / ROAS</td><td class="py-1.5 px-3 text-right text-[#566176]">62.30% / 1.61</td><td class="py-1.5 px-3 text-right font-semibold">60.55% / 1.65</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-1.75 pts</span></td></tr>
-<tr><td class="py-1.5 px-3">TACoS / NTB</td><td class="py-1.5 px-3 text-right text-[#566176]">34.03% / 7.3K</td><td class="py-1.5 px-3 text-right font-semibold">34.26% / 16K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+121% NTB</span></td></tr>
-</tbody>
-</table>
-</div>
-</div>
+        <details class="case-card bg-white border border-[#d8d8d0] rounded-xl overflow-hidden" data-category="health" id="case-health">
+          <summary class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center p-5 cursor-pointer list-none hover:bg-[#fff0e8]">
+            <div class="col-span-2 md:col-span-2">
+              <div class="font-bold text-lg text-[#0b1526]">Health &amp; Wellness</div>
+              <div class="text-xs text-[#566176]">3P Seller Central (FY 2025 vs. 2026 YTD)</div>
+            </div>
+            <div>
+              <div class="text-xl font-bold text-[#b8430e]">+71.9%</div>
+              <div class="text-xs text-[#566176]">Sales ($1.56M to $2.69M)</div>
+            </div>
+            <div>
+              <div class="text-xl font-bold text-[#0f5a4b]">+121%</div>
+              <div class="text-xs text-[#566176]">New-to-brand orders</div>
+            </div>
+            <div class="text-right">
+              <span class="chip chip-good">AHR 1000</span>
+            </div>
+          </summary>
+          <div class="p-6 border-t border-[#e5e4dc] space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-relaxed">
+              <div>
+                <h4 class="font-bold text-[#0b1526] mb-1.5">Challenge &amp; Actions</h4>
+                <p class="text-[#152238] mt-0">Growth-led catalog starting at 62.30% ACoS with 72% of revenue concentrated in the top 10 child ASINs.</p>
+                <ul class="list-disc pl-5 space-y-1 text-[#152238] m-0">
+                  <li>Broadened catalog base: top 10 ASIN share dropped from 72% to 57%; newer ASINs added 27% of sales.</li>
+                  <li>Shifted Sponsored Brands share from 19% to 28% while improving ACoS from 60.7% to 58.1%.</li>
+                  <li>Held Buy Box above 98.5% across periods and scaled NTB orders from 7.3K to 16K.</li>
+                </ul>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm border-collapse">
+                  <thead>
+                    <tr class="bg-[#0b1526] text-white">
+                      <th class="py-2 px-3 text-left">Metric</th>
+                      <th class="py-2 px-3 text-right">2025 FY</th>
+                      <th class="py-2 px-3 text-right">2026 YTD</th>
+                      <th class="py-2 px-3 text-right">Delta</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#e5e4dc]">
+                    <tr><td class="py-1.5 px-3">Ordered Sales</td><td class="py-1.5 px-3 text-right text-[#566176]">$1.56M</td><td class="py-1.5 px-3 text-right font-semibold">$2.69M</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+71.9%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">Units Ordered</td><td class="py-1.5 px-3 text-right text-[#566176]">74.1K</td><td class="py-1.5 px-3 text-right font-semibold">111K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+50.1%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">Ad Spend</td><td class="py-1.5 px-3 text-right text-[#566176]">$532K</td><td class="py-1.5 px-3 text-right font-semibold">$921K</td><td class="py-1.5 px-3 text-right"><span class="chip">+73.1%</span></td></tr>
+                    <tr><td class="py-1.5 px-3">ACoS / ROAS</td><td class="py-1.5 px-3 text-right text-[#566176]">62.30% / 1.61</td><td class="py-1.5 px-3 text-right font-semibold">60.55% / 1.65</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">-1.75 pts</span></td></tr>
+                    <tr><td class="py-1.5 px-3">TACoS / NTB</td><td class="py-1.5 px-3 text-right text-[#566176]">34.03% / 7.3K</td><td class="py-1.5 px-3 text-right font-semibold">34.26% / 16K</td><td class="py-1.5 px-3 text-right"><span class="chip chip-good">+121% NTB</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
 
-<div class="bg-[#fff7f2] border border-[#f2cbb6] border-l-4 border-l-[#ff6a2b] rounded-lg p-4 text-sm space-y-1">
-<div><strong class="text-[#0b1526]">Lesson Learned &amp; Next Strategy (TACoS +0.23 pts):</strong> <span class="text-[#152238]">Heavy new-to-brand expansion (+121%) kept TACoS slightly elevated. Next strategy: cap discovery budgets on non-converting SKUs, harvest repeat-purchase cohorts, and step down bids on high-ACoS exact targets gradually.</span></div>
-<div><strong class="text-[#0b1526]">Fulfillment Guardrail (Dec 2026 Late Shipments 1.33%):</strong> <span class="text-[#152238]">Tighten handling-time cutoffs, reconcile carrier pickup logs early, and pause aggressive top-of-search pushes on any SKU dipping below SLA thresholds.</span></div>
-</div>
+            <div class="bg-[#fff7f2] border border-[#f2cbb6] border-l-4 border-l-[#ff6a2b] rounded-lg p-4 text-sm space-y-1">
+              <div><strong class="text-[#0b1526]">Lesson Learned &amp; Next Strategy (TACoS +0.23 pts):</strong> <span class="text-[#152238]">Heavy new-to-brand expansion (+121%) kept TACoS slightly elevated. Next strategy: cap discovery budgets on non-converting SKUs, harvest repeat-purchase cohorts, and step down bids on high-ACoS exact targets gradually.</span></div>
+              <div><strong class="text-[#0b1526]">Fulfillment Guardrail (Dec 2026 Late Shipments 1.33%):</strong> <span class="text-[#152238]">Tighten handling-time cutoffs, reconcile carrier pickup logs early, and pause aggressive top-of-search pushes on any SKU dipping below SLA thresholds.</span></div>
+            </div>
 
-<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<figure class="m-0">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/health-sales-2026.png" data-caption="Health &amp; Wellness: 2026 YTD Sales ($2.69M)">
                   <img src="images/health-sales-2026.png" alt="Health 2026 YTD sales" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/health-sales-2026.png</span>
-                <button type="button" class="shot-btn empty" data-src="health-sales-2026.png" data-caption="Health &amp; Wellness: 2026 YTD Sales ($2.69M)">
-                  <img src="health-sales-2026.png" alt="Health 2026 YTD sales" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">health-sales-2026.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">2026 YTD Business Report</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">2026 YTD Business Report</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/health-sales-2025.png" data-caption="Health &amp; Wellness: 2025 Sales ($1.56M)">
                   <img src="images/health-sales-2025.png" alt="Health 2025 sales" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/health-sales-2025.png</span>
-                <button type="button" class="shot-btn empty" data-src="health-sales-2025.png" data-caption="Health &amp; Wellness: 2025 Sales ($1.56M)">
-                  <img src="health-sales-2025.png" alt="Health 2025 sales" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">health-sales-2025.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">2025 Baseline Report</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">2025 Baseline Report</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/health-performance-over-time.png" data-caption="Health &amp; Wellness: Performance Over Time">
                   <img src="images/health-performance-over-time.png" alt="Health performance over time" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/health-performance-over-time.png</span>
-                <button type="button" class="shot-btn empty" data-src="health-performance-over-time.png" data-caption="Health &amp; Wellness: Performance Over Time">
-                  <img src="health-performance-over-time.png" alt="Health performance over time" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">health-performance-over-time.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">Performance Over Time</figcaption>
-</figure>
-<figure class="m-0">
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">Performance Over Time</figcaption>
+              </figure>
+              <figure class="m-0">
                 <button type="button" class="shot-btn empty" data-src="images/health-account-health.png" data-caption="Health &amp; Wellness: Account Health (1000)">
                   <img src="images/health-account-health.png" alt="Health account health" loading="lazy">
                   <span class="text-xs text-[#566176] p-3 text-center">images/health-account-health.png</span>
-                <button type="button" class="shot-btn empty" data-src="health-account-health.png" data-caption="Health &amp; Wellness: Account Health (1000)">
-                  <img src="health-account-health.png" alt="Health account health" loading="lazy">
-                  <span class="text-xs text-[#566176] p-3 text-center">health-account-health.png</span>
-</button>
-<figcaption class="text-xs text-[#566176] mt-1.5">Account Health (1000)</figcaption>
-</figure>
-</div>
-</div>
-</details>
-</div>
-</section>
+                </button>
+                <figcaption class="text-xs text-[#566176] mt-1.5">Account Health (1000)</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
 
-<section id="playbooks" aria-labelledby="playbooksHeading">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
-<div>
-<h2 id="playbooksHeading" class="section-heading text-2xl sm:text-3xl m-0">Playbooks &amp; Reporting Architecture</h2>
-<p class="text-sm text-[#566176] mt-2 mb-0">
-Google Drive view-access sheets (paste each Viewer link into data-drive-url once shared) plus instant sample previews and CSV export.
-</p>
-</div>
-</div>
+    <section id="playbooks" aria-labelledby="playbooksHeading">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 id="playbooksHeading" class="section-heading text-2xl sm:text-3xl m-0">Playbooks &amp; Reporting Architecture</h2>
+          <p class="text-sm text-[#566176] mt-2 mb-0">
+            Google Drive view-access sheets (paste remaining Viewer links into data-drive-url once shared) plus instant sample previews and CSV export.
+          </p>
+        </div>
+      </div>
 
-<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-<article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between gap-2 mb-2">
-<span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 01</span>
-<span class="chip">Anyone with link: Viewer</span>
-</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Executive KPI &amp; Waste Rollup</h3>
-<p class="text-sm text-[#566176] mt-0 mb-4">
-Combines Business Report velocity, placement splits, and search term bleeders into one weekly decision sheet with clear next actions.
-</p>
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Sales</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Ad Spend</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">ACoS</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">TACoS</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Buy Box %</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Negatives</span>
-</div>
-</div>
-<div class="flex flex-wrap items-center gap-2.5">
-<a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="" href="#playbooks" target="_blank" rel="noopener noreferrer">
-Open Drive Sheet (View)
-</a>
-<button type="button" data-preview="weekly" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
-Sample Preview
-</button>
-</div>
-</article>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 01</span>
+              <span class="chip">Anyone with link: Viewer</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Executive KPI &amp; Waste Rollup</h3>
+            <p class="text-sm text-[#566176] mt-0 mb-4">
+              Combines Business Report velocity, placement splits, and search term bleeders into one weekly decision sheet with clear next actions.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Sales</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Ad Spend</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">ACoS</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">TACoS</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Buy Box %</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Negatives</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="" href="#playbooks" target="_blank" rel="noopener noreferrer">
+              Open Drive Sheet (View)
+            </a>
+            <button type="button" data-preview="weekly" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
+              Sample Preview
+            </button>
+          </div>
+        </article>
 
-<article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between gap-2 mb-2">
-<span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 02</span>
-<span class="chip">Anyone with link: Viewer</span>
-</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">SKU Profitability &amp; Break-Even Model</h3>
-<p class="text-sm text-[#566176] mt-0 mb-4">
-Maps landed COGS, referral fees, FBA fees, and ad cost per unit to establish true break-even ACoS before scaling budgets.
-</p>
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">SKU</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Price</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">COGS</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">FBA Fee</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Net Margin</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Break-Even ACoS</span>
-</div>
-</div>
-<div class="flex flex-wrap items-center gap-2.5">
-<a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="" href="#playbooks" target="_blank" rel="noopener noreferrer">
-Open Drive Sheet (View)
-</a>
-<button type="button" data-preview="profit" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
-Sample Preview
-</button>
-</div>
-</article>
+        <article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 02</span>
+              <span class="chip chip-good">Drive View Ready</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Search Term Waste &amp; Bleeder Audit</h3>
+            <p class="text-sm text-[#566176] mt-0 mb-4">
+              Sanitized search term and targeting bleeder audit mapping spend, clicks, orders, and negative actions before bid cuts.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Search Term</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Campaign</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Spend</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Clicks</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Orders</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Action</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="https://docs.google.com/spreadsheets/d/1yzIn61_0iLTE5FS8NDNZXl-sgnjDJD0bkYICZSxlvKo/edit?usp=sharing" href="https://docs.google.com/spreadsheets/d/1yzIn61_0iLTE5FS8NDNZXl-sgnjDJD0bkYICZSxlvKo/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+              Open Drive Sheet (View)
+            </a>
+            <button type="button" data-preview="profit" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
+              Sample Preview
+            </button>
+          </div>
+        </article>
 
-<article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between gap-2 mb-2">
-<span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 03</span>
-<span class="chip">Anyone with link: Viewer</span>
-</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Compliance, NDC &amp; Variation Control</h3>
-<p class="text-sm text-[#566176] mt-0 mb-4">
-Tracks NDC filings, DailyMed label alignment, claim reviews, GTIN exemptions, and parent/child flat-file rebuilds.
-</p>
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">ASIN</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">NDC Filing</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">DailyMed Match</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Risk Flag</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Status</span>
-</div>
-</div>
-<div class="flex flex-wrap items-center gap-2.5">
-<a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="" href="#playbooks" target="_blank" rel="noopener noreferrer">
-Open Drive Sheet (View)
-</a>
-<button type="button" data-preview="compliance" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
-Sample Preview
-</button>
-</div>
-</article>
+        <article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 03</span>
+              <span class="chip">Anyone with link: Viewer</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Compliance, NDC &amp; Variation Control</h3>
+            <p class="text-sm text-[#566176] mt-0 mb-4">
+              Tracks NDC filings, DailyMed label alignment, claim reviews, GTIN exemptions, and parent/child flat-file rebuilds.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">ASIN</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">NDC Filing</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">DailyMed Match</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Risk Flag</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Status</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="" href="#playbooks" target="_blank" rel="noopener noreferrer">
+              Open Drive Sheet (View)
+            </a>
+            <button type="button" data-preview="compliance" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
+              Sample Preview
+            </button>
+          </div>
+        </article>
 
-<article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between gap-2 mb-2">
-<span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 04</span>
-<span class="chip">Anyone with link: Viewer</span>
-</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Bulk Campaign Builder &amp; Bleeder Rules</h3>
-<p class="text-sm text-[#566176] mt-0 mb-4">
-Isolates 1 to 5 targets per campaign, separates Top of Search and Rest of Search modifiers, and enforces click-to-order bleeders.
-</p>
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Campaign Pattern</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Match Type</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Placement</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Bleeder Rule</span>
-<span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Status</span>
-</div>
-</div>
-<div class="flex flex-wrap items-center gap-2.5">
-<a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="https://docs.google.com/spreadsheets/d/1yzIn61_0iLTE5FS8NDNZXl-sgnjDJD0bkYICZSxlvKo/edit?usp=sharing" href="#playbooks" target="_blank" rel="noopener noreferrer">
-Open Drive Sheet (View)
-</a>
-<button type="button" data-preview="bulk" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
-Sample Preview
-</button>
-</div>
-</article>
-</div>
-</section>
+        <article class="bg-white border border-[#d8d8d0] rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#b8430e]">Framework 04</span>
+              <span class="chip">Anyone with link: Viewer</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Bulk Campaign Builder &amp; Bleeder Rules</h3>
+            <p class="text-sm text-[#566176] mt-0 mb-4">
+              Isolates 1 to 5 targets per campaign, separates Top of Search and Rest of Search modifiers, and enforces click-to-order bleeders.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Campaign Pattern</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Match Type</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Placement</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Bleeder Rule</span>
+              <span class="px-2.5 py-1 rounded bg-[#f6f4ee] border border-[#d8d8d0] text-xs font-medium">Status</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a class="drive-btn px-4 py-2 rounded-lg bg-[#0b1526] text-white text-sm font-semibold hover:bg-[#1b2e4d] no-underline" data-drive-url="" href="#playbooks" target="_blank" rel="noopener noreferrer">
+              Open Drive Sheet (View)
+            </a>
+            <button type="button" data-preview="bulk" class="preview-btn px-3.5 py-2 rounded-lg bg-[#f6f4ee] text-[#152238] border border-[#d8d8d0] text-sm font-semibold hover:border-[#ff6a2b] cursor-pointer">
+              Sample Preview
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
 
-<section id="experience" aria-labelledby="expHeading">
-<h2 id="expHeading" class="section-heading text-2xl sm:text-3xl mb-2">Scope &amp; Experience</h2>
-<p class="text-sm text-[#566176] mb-6 max-w-3xl">
-Solo execution across 15+ brands in 3P Seller Central and 1P Vendor Central, including agency operations at Vines Commerce.
-</p>
+    <section id="experience" aria-labelledby="expHeading">
+      <h2 id="expHeading" class="section-heading text-2xl sm:text-3xl mb-2">Scope &amp; Experience</h2>
+      <p class="text-sm text-[#566176] mb-6 max-w-3xl">
+        Solo execution across 15+ brands in 3P Seller Central and 1P Vendor Central, including agency operations at Vines Commerce.
+      </p>
 
-<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-6">
-<article class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
-<div class="text-xs font-semibold uppercase tracking-wider text-[#b8430e] mb-1">Agency Experience</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Vines Commerce</h3>
-<p class="text-xs text-[#566176] mb-3">Multi-Account Operations &amp; Reporting</p>
-<ul class="list-disc pl-4 space-y-1.5 text-sm text-[#152238] m-0">
-<li>Built weekly report templates and daily SKU trackers with Excel VBA history logs.</li>
-<li>Ran multi-ASIN listing audits, SEO rewrites, and bulk catalog optimization.</li>
-<li>Executed a tiered Buy Box suppression appeal covering 14 ASINs.</li>
-</ul>
-</article>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-6">
+        <article class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[#b8430e] mb-1">Agency Experience</div>
+          <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Vines Commerce</h3>
+          <p class="text-xs text-[#566176] mb-3">Multi-Account Operations &amp; Reporting</p>
+          <ul class="list-disc pl-4 space-y-1.5 text-sm text-[#152238] m-0">
+            <li>Built weekly report templates and daily SKU trackers with Excel VBA history logs.</li>
+            <li>Ran multi-ASIN listing audits, SEO rewrites, and bulk catalog optimization.</li>
+            <li>Executed a tiered Buy Box suppression appeal covering 14 ASINs.</li>
+          </ul>
+        </article>
 
-<article class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#ff6a2b] rounded-xl p-5">
-<div class="text-xs font-semibold uppercase tracking-wider text-[#b8430e] mb-1">Catalog &amp; Compliance</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Variations, Flat Files &amp; Appeals</h3>
-<p class="text-xs text-[#566176] mb-3">3P Seller Central &amp; 1P Vendor Central</p>
-<ul class="list-disc pl-4 space-y-1.5 text-sm text-[#152238] m-0">
-<li>Built and repaired parent/child variations, flat files, and Amazon Custom setups.</li>
-<li>Reinstated 3 listings through NDC applications and DailyMed label alignment.</li>
-<li>Cleared EPA pesticide claims, OTC vs. cosmetic flags, and multi-image suppressions.</li>
-</ul>
-</article>
+        <article class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#ff6a2b] rounded-xl p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[#b8430e] mb-1">Catalog &amp; Compliance</div>
+          <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Variations, Flat Files &amp; Appeals</h3>
+          <p class="text-xs text-[#566176] mb-3">3P Seller Central &amp; 1P Vendor Central</p>
+          <ul class="list-disc pl-4 space-y-1.5 text-sm text-[#152238] m-0">
+            <li>Built and repaired parent/child variations, flat files, and Amazon Custom setups.</li>
+            <li>Reinstated 3 listings through NDC applications and DailyMed label alignment.</li>
+            <li>Cleared EPA pesticide claims, OTC vs. cosmetic flags, and multi-image suppressions.</li>
+          </ul>
+        </article>
 
-<article class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0f5a4b] rounded-xl p-5">
-<div class="text-xs font-semibold uppercase tracking-wider text-[#b8430e] mb-1">PPC &amp; TACoS</div>
-<h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Search Architecture &amp; Margin</h3>
-<p class="text-xs text-[#566176] mb-3">Sponsored Products, Brands &amp; Display</p>
-<ul class="list-disc pl-4 space-y-1.5 text-sm text-[#152238] m-0">
-<li>Isolated priority terms in 5-keyword Exact and Phrase campaigns with placement modifiers.</li>
-<li>Applied custom bleeder rules, negative phrase lists, and search term harvesting.</li>
-<li>Anchored budget shifts on TACoS and contribution profit rather than ACoS alone.</li>
-</ul>
-</article>
-</div>
+        <article class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0f5a4b] rounded-xl p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[#b8430e] mb-1">PPC &amp; TACoS</div>
+          <h3 class="text-lg font-bold text-[#0b1526] mt-0 mb-2">Search Architecture &amp; Margin</h3>
+          <p class="text-xs text-[#566176] mb-3">Sponsored Products, Brands &amp; Display</p>
+          <ul class="list-disc pl-4 space-y-1.5 text-sm text-[#152238] m-0">
+            <li>Isolated priority terms in 5-keyword Exact and Phrase campaigns with placement modifiers.</li>
+            <li>Applied custom bleeder rules, negative phrase lists, and search term harvesting.</li>
+            <li>Anchored budget shifts on TACoS and contribution profit rather than ACoS alone.</li>
+          </ul>
+        </article>
+      </div>
 
-<div class="bg-[#0b1526] text-[#f6f4ee] rounded-xl p-6">
-<div class="text-xs uppercase tracking-wider text-[#ff8a4c] font-semibold mb-3">Stack</div>
-<div class="flex flex-wrap gap-2">
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Seller Central</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Bulk Operations</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Brand Analytics (SQP)</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Amazon Marketing Cloud (AMC)</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Data Dive</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Helium 10 (Cerebro, Magnet)</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">PickFu / Manage Your Experiments</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Scale Insights / Perpetua</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Sellerboard</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Sold Scope</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Jungle Scout</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Excel &amp; Google Sheets</span>
-<span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">AI Workflows (ChatGPT, Claude, Gemini)</span>
-</div>
-</div>
-</section>
+      <div class="bg-[#0b1526] text-[#f6f4ee] rounded-xl p-6">
+        <div class="text-xs uppercase tracking-wider text-[#ff8a4c] font-semibold mb-3">Stack</div>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Seller Central</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Bulk Operations</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Brand Analytics (SQP)</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Amazon Marketing Cloud (AMC)</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Data Dive</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Helium 10 (Cerebro, Magnet)</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">PickFu / Manage Your Experiments</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Scale Insights / Perpetua</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Sellerboard</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Sold Scope</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Jungle Scout</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">Excel &amp; Google Sheets</span>
+          <span class="px-3 py-1.5 rounded-md bg-[#162846] border border-[#2d456b] text-sm">AI Workflows (ChatGPT, Claude, Gemini)</span>
+        </div>
+      </div>
+    </section>
 
-<section id="process" aria-labelledby="processHeading">
-<h2 id="processHeading" class="section-heading text-2xl sm:text-3xl mb-6">How I Work an Account</h2>
-<ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 list-none p-0 m-0">
-<li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
-<div class="text-3xl font-bold text-[#b8430e] mb-2">01</div>
-<h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Audit</h3>
-<p class="text-sm text-[#566176] m-0">Sales, search term, bulk, and catalog exports to locate every margin leak.</p>
-</li>
-<li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
-<div class="text-3xl font-bold text-[#b8430e] mb-2">02</div>
-<h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Fix Foundation</h3>
-<p class="text-sm text-[#566176] m-0">Parent/child architecture, listings, Buy Box recovery, and policy compliance.</p>
-</li>
-<li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
-<div class="text-3xl font-bold text-[#b8430e] mb-2">03</div>
-<h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Scale</h3>
-<p class="text-sm text-[#566176] m-0">Shift spend into isolated match types and placements that earn TACoS headroom.</p>
-</li>
-<li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
-<div class="text-3xl font-bold text-[#b8430e] mb-2">04</div>
-<h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Report</h3>
-<p class="text-sm text-[#566176] m-0">Weekly decision snapshot with clear next actions, risk flags, and due dates.</p>
-</li>
-</ol>
-</section>
+    <section id="process" aria-labelledby="processHeading">
+      <h2 id="processHeading" class="section-heading text-2xl sm:text-3xl mb-6">How I Work an Account</h2>
+      <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 list-none p-0 m-0">
+        <li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
+          <div class="text-3xl font-bold text-[#b8430e] mb-2">01</div>
+          <h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Audit</h3>
+          <p class="text-sm text-[#566176] m-0">Sales, search term, bulk, and catalog exports to locate every margin leak.</p>
+        </li>
+        <li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
+          <div class="text-3xl font-bold text-[#b8430e] mb-2">02</div>
+          <h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Fix Foundation</h3>
+          <p class="text-sm text-[#566176] m-0">Parent/child architecture, listings, Buy Box recovery, and policy compliance.</p>
+        </li>
+        <li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
+          <div class="text-3xl font-bold text-[#b8430e] mb-2">03</div>
+          <h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Scale</h3>
+          <p class="text-sm text-[#566176] m-0">Shift spend into isolated match types and placements that earn TACoS headroom.</p>
+        </li>
+        <li class="bg-white border border-[#d8d8d0] border-t-4 border-t-[#0b1526] rounded-xl p-5">
+          <div class="text-3xl font-bold text-[#b8430e] mb-2">04</div>
+          <h3 class="text-base font-bold text-[#0b1526] mt-0 mb-1">Report</h3>
+          <p class="text-sm text-[#566176] m-0">Weekly decision snapshot with clear next actions, risk flags, and due dates.</p>
+        </li>
+      </ol>
+    </section>
 
-<section id="contact" class="bg-[#0b1526] text-[#f6f4ee] rounded-2xl p-8 border border-[#2a3b57]">
-<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
-<div>
-<h2 class="text-2xl sm:text-3xl font-bold text-white mt-0 mb-2">Need one operator for catalog, ads, and health?</h2>
-<p class="text-[#c5ccda] m-0 max-w-xl">
-Share your marketplace, SKU count, and main bottleneck. I start with an audit, written priorities, and a weekly decision sheet.
-</p>
-</div>
-<div class="flex flex-wrap gap-3">
-<a href="mailto:rehan.brandmanager@gmail.com" class="px-5 py-3 rounded-lg bg-[#ff6a2b] text-[#0b1526] font-semibold text-sm hover:bg-[#ff8a4c] no-underline">
-Email Rehan
-</a>
-<a href="https://www.linkedin.com/in/rehan-ahmad-9551b21ab" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#162846] text-white font-semibold text-sm border border-[#314b75] hover:border-[#ff8a4c] no-underline">
-LinkedIn
-</a>
-</div>
-</div>
-</section>
-</main>
+    <section id="contact" class="bg-[#0b1526] text-[#f6f4ee] rounded-2xl p-8 border border-[#2a3b57]">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-0 mb-2">Need one operator for catalog, ads, and health?</h2>
+          <p class="text-[#c5ccda] m-0 max-w-xl">
+            Share your marketplace, SKU count, and main bottleneck. I start with an audit, written priorities, and a weekly decision sheet.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="mailto:rehan.brandmanager@gmail.com" class="px-5 py-3 rounded-lg bg-[#ff6a2b] text-[#0b1526] font-semibold text-sm hover:bg-[#ff8a4c] no-underline">
+            Email Rehan
+          </a>
+          <a href="https://www.linkedin.com/in/rehan-ahmad-9551b21ab" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#162846] text-white font-semibold text-sm border border-[#314b75] hover:border-[#ff8a4c] no-underline">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer class="bg-[#0b1526] text-[#9fb0cc] py-7 border-t border-[#2a3b57]">
-<div class="wrap flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm">
-<div><strong class="text-white">Rehan Ahmad</strong> · Amazon Brand Manager &amp; Ads Strategist</div>
-<div class="flex flex-wrap gap-5">
-<a href="https://www.linkedin.com/in/rehan-ahmad-9551b21ab" target="_blank" rel="noopener noreferrer" class="text-[#ff8a4c] hover:underline">LinkedIn</a>
-<a href="mailto:rehan.brandmanager@gmail.com" class="text-[#ff8a4c] hover:underline">rehan.brandmanager@gmail.com</a>
-</div>
-</div>
-</footer>
+  <footer class="bg-[#0b1526] text-[#9fb0cc] py-7 border-t border-[#2a3b57]">
+    <div class="wrap flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm">
+      <div><strong class="text-white">Rehan Ahmad</strong> | Amazon Brand Manager &amp; Ads Strategist</div>
+      <div class="flex flex-wrap gap-5">
+        <a href="https://www.linkedin.com/in/rehan-ahmad-9551b21ab" target="_blank" rel="noopener noreferrer" class="text-[#ff8a4c] hover:underline">LinkedIn</a>
+        <a href="mailto:rehan.brandmanager@gmail.com" class="text-[#ff8a4c] hover:underline">rehan.brandmanager@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 
-<dialog id="shotDialog" aria-label="Screenshot viewer">
-<div class="flex items-center justify-between gap-4 px-4 py-3 border-b border-[#2a3b57] text-sm">
-<span id="shotCaption" class="truncate text-[#f6f4ee]"></span>
-<form method="dialog" class="m-0">
-<button type="submit" class="px-3 py-1 rounded bg-[#ff6a2b] text-[#0b1526] font-semibold cursor-pointer">Close</button>
-</form>
-</div>
-<div class="h-[calc(100%-56px)] overflow-auto flex items-center justify-center p-4">
-<img id="shotBig" src="" alt="" class="max-w-full max-h-full cursor-zoom-in rounded">
-</div>
-</dialog>
+  <dialog id="shotDialog" aria-label="Screenshot viewer">
+    <div class="flex items-center justify-between gap-4 px-4 py-3 border-b border-[#2a3b57] text-sm">
+      <span id="shotCaption" class="truncate text-[#f6f4ee]"></span>
+      <form method="dialog" class="m-0">
+        <button type="submit" class="px-3 py-1 rounded bg-[#ff6a2b] text-[#0b1526] font-semibold cursor-pointer">Close</button>
+      </form>
+    </div>
+    <div class="h-[calc(100%-56px)] overflow-auto flex items-center justify-center p-4">
+      <img id="shotBig" src="" alt="" class="max-w-full max-h-full cursor-zoom-in rounded">
+    </div>
+  </dialog>
 
-<dialog id="sheetDialog" aria-label="Sample sheet preview" class="h-auto max-h-[85vh]">
-<div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-[#2a3b57] text-sm">
-<div>
-<strong id="sheetTitle" class="text-white block"></strong>
-<span id="sheetNote" class="text-xs text-[#c5ccda]"></span>
-</div>
-<div class="flex items-center gap-2">
-<button type="button" id="downloadSheetCsvBtn" class="px-3 py-1.5 rounded bg-[#ff6a2b] text-[#0b1526] font-semibold text-xs cursor-pointer">
-Download CSV
-</button>
-<form method="dialog" class="m-0">
-<button type="submit" class="px-3 py-1.5 rounded bg-[#162846] text-white border border-[#314b75] text-xs cursor-pointer">Close</button>
-</form>
-</div>
-</div>
-<div class="p-5 bg-[#f6f4ee] text-[#152238] overflow-auto">
-<table class="w-full min-w-[620px] text-sm border-collapse bg-white rounded-lg overflow-hidden border border-[#d8d8d0]">
-<thead id="sheetHead"></thead>
-<tbody id="sheetBody" class="divide-y divide-[#e5e4dc]"></tbody>
-</table>
-</div>
-</dialog>
+  <dialog id="sheetDialog" aria-label="Sample sheet preview" class="h-auto max-h-[85vh]">
+    <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-[#2a3b57] text-sm">
+      <div>
+        <strong id="sheetTitle" class="text-white block"></strong>
+        <span id="sheetNote" class="text-xs text-[#c5ccda]"></span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" id="downloadSheetCsvBtn" class="px-3 py-1.5 rounded bg-[#ff6a2b] text-[#0b1526] font-semibold text-xs cursor-pointer">
+          Download CSV
+        </button>
+        <form method="dialog" class="m-0">
+          <button type="submit" class="px-3 py-1.5 rounded bg-[#162846] text-white border border-[#314b75] text-xs cursor-pointer">Close</button>
+        </form>
+      </div>
+    </div>
+    <div class="p-5 bg-[#f6f4ee] text-[#152238] overflow-auto">
+      <table class="w-full min-w-[620px] text-sm border-collapse bg-white rounded-lg overflow-hidden border border-[#d8d8d0]">
+        <thead id="sheetHead"></thead>
+        <tbody id="sheetBody" class="divide-y divide-[#e5e4dc]"></tbody>
+      </table>
+    </div>
+  </dialog>
 
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<script>
-(function () {
-"use strict";
+  <script>
+    (function () {
+      "use strict";
 
-const toastEl = document.getElementById("toast");
-let toastTimer = null;
-function showToast(msg) {
-toastEl.textContent = msg;
-toastEl.classList.add("show");
-clearTimeout(toastTimer);
-toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
-}
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
 
-const copyEmailBtn = document.getElementById("copyEmailBtn");
-if (copyEmailBtn) {
-copyEmailBtn.addEventListener("click", () => {
-const email = "rehan.brandmanager@gmail.com";
-try {
-const ta = document.createElement("textarea");
-ta.value = email;
-ta.style.position = "fixed";
-ta.style.opacity = "0";
-document.body.appendChild(ta);
-ta.select();
-document.execCommand("copy");
-document.body.removeChild(ta);
-showToast("Copied " + email);
-} catch (err) {
-showToast("Email: " + email);
-}
-});
-}
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", () => {
+          const email = "rehan.brandmanager@gmail.com";
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = email;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            showToast("Copied " + email);
+          } catch (err) {
+            showToast("Email: " + email);
+          }
+        });
+      }
 
-document.querySelectorAll(".drive-btn[data-drive-url]").forEach((link) => {
-const url = (link.dataset.driveUrl || "").trim();
-if (url) {
-link.href = url;
-} else {
-link.addEventListener("click", (e) => {
-e.preventDefault();
-showToast("Paste the Google Drive Viewer link into data-drive-url");
-});
-}
-});
+      document.querySelectorAll(".drive-btn[data-drive-url]").forEach((link) => {
+        const url = (link.dataset.driveUrl || "").trim();
+        if (url) {
+          link.href = url;
+        } else {
+          link.addEventListener("click", (e) => {
+            e.preventDefault();
+            showToast("Paste the Google Drive Viewer link into data-drive-url");
+          });
+        }
+      });
 
-const filterButtons = document.querySelectorAll(".case-filter-btn");
-const caseCards = document.querySelectorAll(".case-card");
-const compareBtn = document.getElementById("toggleCompareBtn");
-const compareMatrix = document.getElementById("comparisonMatrix");
+      const filterButtons = document.querySelectorAll(".case-filter-btn");
+      const caseCards = document.querySelectorAll(".case-card");
+      const compareBtn = document.getElementById("toggleCompareBtn");
+      const compareMatrix = document.getElementById("comparisonMatrix");
 
-function applyCaseFilter(category) {
-filterButtons.forEach((btn) => {
-const active = btn.dataset.caseFilter === category;
-btn.className = active
-? "case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-[#0b1526] text-white cursor-pointer"
-: "case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer";
-});
+      function applyCaseFilter(category) {
+        filterButtons.forEach((btn) => {
+          const active = btn.dataset.caseFilter === category;
+          btn.className = active
+            ? "case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-[#0b1526] text-white cursor-pointer"
+            : "case-filter-btn px-3.5 py-2 rounded-lg text-sm font-semibold bg-white text-[#152238] border border-[#d8d8d0] hover:border-[#ff6a2b] cursor-pointer";
+        });
 
-caseCards.forEach((card) => {
-const match = category === "all" || card.dataset.category === category;
-card.style.display = match ? "" : "none";
-if (match && category !== "all") card.open = true;
-});
-}
+        caseCards.forEach((card) => {
+          const match = category === "all" || card.dataset.category === category;
+          card.style.display = match ? "" : "none";
+          if (match && category !== "all") card.open = true;
+        });
+      }
 
-filterButtons.forEach((btn) => {
-btn.addEventListener("click", () => applyCaseFilter(btn.dataset.caseFilter));
-});
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => applyCaseFilter(btn.dataset.caseFilter));
+      });
 
-document.querySelectorAll("[data-jump-case]").forEach((link) => {
-link.addEventListener("click", () => {
-const cat = link.dataset.jumpCase;
-applyCaseFilter(cat);
-const target = document.getElementById("case-" + cat);
-if (target) target.open = true;
-});
-});
+      document.querySelectorAll("[data-jump-case]").forEach((link) => {
+        link.addEventListener("click", () => {
+          const cat = link.dataset.jumpCase;
+          applyCaseFilter(cat);
+          const target = document.getElementById("case-" + cat);
+          if (target) target.open = true;
+        });
+      });
 
-if (compareBtn && compareMatrix) {
-compareBtn.addEventListener("click", () => {
-const isHidden = compareMatrix.classList.toggle("hidden");
-compareBtn.textContent = isHidden ? "Comparison Matrix" : "Hide Matrix";
-});
-}
+      if (compareBtn && compareMatrix) {
+        compareBtn.addEventListener("click", () => {
+          const isHidden = compareMatrix.classList.toggle("hidden");
+          compareBtn.textContent = isHidden ? "Comparison Matrix" : "Hide Matrix";
+        });
+      }
 
-const sheetSamples = {
-weekly: {
-title: "Executive KPI & Waste Rollup",
-note: "Sample weekly snapshot columns and triage logic.",
-columns: ["Category", "Sales (7d)", "Ad Spend", "ACoS", "TACoS", "Buy Box", "Action"],
-rows: [
-["Pet & Home Care", "$14,820", "$3,310", "36.8%", "22.3%", "98.4%", "Scale SB video on top 3 terms"],
-["Electronics", "$118,400", "$11,250", "19.9%", "9.5%", "90.1%", "Audit rest-of-search traffic"],
-["Health & Wellness", "$62,150", "$21,290", "60.4%", "34.2%", "99.1%", "Negate non-converting broad terms"]
-]
-},
-profit: {
-title: "SKU Profitability & Break-Even Model",
-note: "Unit economics guardrail for setting bid ceilings.",
-columns: ["SKU", "Price", "COGS", "FBA + Ref", "Ad/Unit", "Margin", "Break-Even ACoS"],
-rows: [
-["PET-SPRAY-32OZ", "$24.99", "$5.40", "$8.15", "$4.20", "28.9%", "45.8%"],
-["ELEC-HUB-USBC", "$86.40", "$26.00", "$14.80", "$8.20", "43.3%", "52.8%"],
-["HLTH-NAD-60CT", "$38.00", "$8.10", "$7.90", "$12.90", "23.9%", "57.9%"]
-]
-},
-compliance: {
-title: "Compliance, NDC & Variation Control",
-note: "Regulatory filing and catalog integrity tracker.",
-columns: ["ASIN", "Filing / NDC", "Label Match", "Flag", "Status"],
-rows: [
-["B00REG01", "NDC 71234-010", "DailyMed Match", "OTC vs Cosmetic", "Reinstated"],
-["B00REG02", "NDC 71234-014", "DailyMed Match", "EPA Claim Check", "Reinstated"],
-["B00CUST09", "GTIN Exempt", "Custom Dim JSON", "Parent/Child Sync", "Live"]
-]
-},
-bulk: {
-title: "Bulk Campaign Builder & Bleeder Rules",
-note: "Isolated match-type structure and placement guardrails.",
-columns: ["Campaign Pattern", "Match Type", "Placement", "Bleeder Rule", "Status"],
-rows: [
-["SP_EXACT_CORE_TOS", "Exact (<=5 KW)", "Top of Search +45%", "25 clicks / 0 orders", "Active"],
-["SP_PHRASE_HARVEST", "Phrase (<=5 KW)", "Rest of Search 0%", "20 clicks / 0 orders", "Active"],
-["SP_BROAD_DISCOVERY", "Broad (SKW)", "Dynamic Down Only", "18 clicks / 0 orders", "Active"]
-]
-}
-};
+      const sheetSamples = {
+        weekly: {
+          title: "Executive KPI & Waste Rollup",
+          note: "Sample weekly snapshot columns and triage logic.",
+          columns: ["Category", "Sales (7d)", "Ad Spend", "ACoS", "TACoS", "Buy Box", "Action"],
+          rows: [
+            ["Pet & Home Care", "$14,820", "$3,310", "36.8%", "22.3%", "98.4%", "Scale SB video on top 3 terms"],
+            ["Electronics", "$118,400", "$11,250", "19.9%", "9.5%", "90.1%", "Audit rest-of-search traffic"],
+            ["Health & Wellness", "$62,150", "$21,290", "60.4%", "34.2%", "99.1%", "Negate non-converting broad terms"]
+          ]
+        },
+        profit: {
+          title: "Search Term Waste & Bleeder Audit",
+          note: "Sanitized bleeder triage sample rows.",
+          columns: ["Portfolio", "Match Type", "Spend", "Clicks", "Orders", "Action"],
+          rows: [
+            ["Electronics - SBC Kit 01", "PT Catch All", "$97.72", "54", "0", "Added as Neg. Product"],
+            ["Electronics - Input Gear 02", "PT U&D", "$42.20", "49", "1", "Added as Neg. Product"],
+            ["Auto & Accessories - Clip 01", "BROAD", "$19.50", "32", "2", "Paused"]
+          ]
+        },
+        compliance: {
+          title: "Compliance, NDC & Variation Control",
+          note: "Regulatory filing and catalog integrity tracker.",
+          columns: ["ASIN", "Filing / NDC", "Label Match", "Flag", "Status"],
+          rows: [
+            ["B00REG01", "NDC 71234-010", "DailyMed Match", "OTC vs Cosmetic", "Reinstated"],
+            ["B00REG02", "NDC 71234-014", "DailyMed Match", "EPA Claim Check", "Reinstated"],
+            ["B00CUST09", "GTIN Exempt", "Custom Dim JSON", "Parent/Child Sync", "Live"]
+          ]
+        },
+        bulk: {
+          title: "Bulk Campaign Builder & Bleeder Rules",
+          note: "Isolated match-type structure and placement guardrails.",
+          columns: ["Campaign Pattern", "Match Type", "Placement", "Bleeder Rule", "Status"],
+          rows: [
+            ["SP_EXACT_CORE_TOS", "Exact (<=5 KW)", "Top of Search +45%", "25 clicks / 0 orders", "Active"],
+            ["SP_PHRASE_HARVEST", "Phrase (<=5 KW)", "Rest of Search 0%", "20 clicks / 0 orders", "Active"],
+            ["SP_BROAD_DISCOVERY", "Broad (SKW)", "Dynamic Down Only", "18 clicks / 0 orders", "Active"]
+          ]
+        }
+      };
 
-const sheetDlg = document.getElementById("sheetDialog");
-const sheetTitle = document.getElementById("sheetTitle");
-const sheetNote = document.getElementById("sheetNote");
-const sheetHead = document.getElementById("sheetHead");
-const sheetBody = document.getElementById("sheetBody");
-const downloadCsvBtn = document.getElementById("downloadSheetCsvBtn");
-let currentSheetKey = "weekly";
+      const sheetDlg = document.getElementById("sheetDialog");
+      const sheetTitle = document.getElementById("sheetTitle");
+      const sheetNote = document.getElementById("sheetNote");
+      const sheetHead = document.getElementById("sheetHead");
+      const sheetBody = document.getElementById("sheetBody");
+      const downloadCsvBtn = document.getElementById("downloadSheetCsvBtn");
+      let currentSheetKey = "weekly";
 
-document.querySelectorAll(".preview-btn").forEach((btn) => {
-btn.addEventListener("click", () => {
-const key = btn.dataset.preview;
-const data = sheetSamples[key];
-if (!data) return;
-currentSheetKey = key;
-sheetTitle.textContent = data.title;
-sheetNote.textContent = data.note;
-sheetHead.innerHTML =
-"<tr class='bg-[#0b1526] text-white'>" +
-data.columns.map((c) => "<th class='py-2.5 px-3 text-left font-medium'>" + c + "</th>").join("") +
-"</tr>";
-sheetBody.innerHTML = data.rows
-.map(
-(r) =>
-"<tr class='hover:bg-[#fff0e8]'>" +
-r
-.map((cell, i) =>
-"<td class='py-2.5 px-3 " + (i === 0 ? "font-semibold text-[#0b1526]" : "text-[#152238]") + "'>" + cell + "</td>"
-)
-.join("") +
-"</tr>"
-)
-.join("");
-sheetDlg.showModal();
-});
-});
+      document.querySelectorAll(".preview-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.preview;
+          const data = sheetSamples[key];
+          if (!data) return;
+          currentSheetKey = key;
+          sheetTitle.textContent = data.title;
+          sheetNote.textContent = data.note;
+          sheetHead.innerHTML =
+            "<tr class='bg-[#0b1526] text-white'>" +
+            data.columns.map((c) => "<th class='py-2.5 px-3 text-left font-medium'>" + c + "</th>").join("") +
+            "</tr>";
+          sheetBody.innerHTML = data.rows
+            .map(
+              (r) =>
+                "<tr class='hover:bg-[#fff0e8]'>" +
+                r
+                  .map((cell, i) =>
+                    "<td class='py-2.5 px-3 " + (i === 0 ? "font-semibold text-[#0b1526]" : "text-[#152238]") + "'>" + cell + "</td>"
+                  )
+                  .join("") +
+                "</tr>"
+            )
+            .join("");
+          sheetDlg.showModal();
+        });
+      });
 
-if (downloadCsvBtn) {
-downloadCsvBtn.addEventListener("click", () => {
-const data = sheetSamples[currentSheetKey];
-if (!data) return;
-const esc = (v) => '"' + String(v).replace(/"/g, '""') + '"';
-const csv = [data.columns.map(esc).join(","), ...data.rows.map((r) => r.map(esc).join(","))].join("\n");
-try {
-const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
-const url = URL.createObjectURL(blob);
-const a = document.createElement("a");
-a.href = url;
-a.download = "rehan-ahmad-" + currentSheetKey + "-sample.csv";
-document.body.appendChild(a);
-a.click();
-document.body.removeChild(a);
-URL.revokeObjectURL(url);
-showToast("Downloaded " + data.title + " CSV");
-} catch (err) {
-showToast("CSV download not available in this preview frame");
-}
-});
-}
+      if (downloadCsvBtn) {
+        downloadCsvBtn.addEventListener("click", () => {
+          const data = sheetSamples[currentSheetKey];
+          if (!data) return;
+          const esc = (v) => '"' + String(v).replace(/"/g, '""') + '"';
+          const csv = [data.columns.map(esc).join(","), ...data.rows.map((r) => r.map(esc).join(","))].join("\n");
+          try {
+            const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "rehan-ahmad-" + currentSheetKey + "-sample.csv";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast("Downloaded " + data.title + " CSV");
+          } catch (err) {
+            showToast("CSV download not available in this preview frame");
+          }
+        });
+      }
 
-if (sheetDlg) {
-sheetDlg.addEventListener("click", (e) => {
-if (e.target === sheetDlg) sheetDlg.close();
-});
-}
+      if (sheetDlg) {
+        sheetDlg.addEventListener("click", (e) => {
+          if (e.target === sheetDlg) sheetDlg.close();
+        });
+      }
 
-const dlg = document.getElementById("shotDialog");
-const bigImg = document.getElementById("shotBig");
-const capEl = document.getElementById("shotCaption");
+      const dlg = document.getElementById("shotDialog");
+      const bigImg = document.getElementById("shotBig");
+      const capEl = document.getElementById("shotCaption");
 
-document.querySelectorAll(".shot-btn").forEach((btn) => {
-const img = btn.querySelector("img");
-const markEmpty = () => btn.classList.add("empty");
-const markLoaded = () => btn.classList.remove("empty");
+      document.querySelectorAll(".shot-btn").forEach((btn) => {
+        const img = btn.querySelector("img");
+        const markEmpty = () => btn.classList.add("empty");
+        const markLoaded = () => btn.classList.remove("empty");
 
-img.addEventListener("load", markLoaded);
-img.addEventListener("error", markEmpty);
-if (img.complete && img.naturalWidth > 0) {
-markLoaded();
-} else {
-markEmpty();
-}
+        img.addEventListener("load", markLoaded);
+        img.addEventListener("error", markEmpty);
+        if (img.complete && img.naturalWidth > 0) {
+          markLoaded();
+        } else {
+          markEmpty();
+        }
 
-btn.addEventListener("click", () => {
-if (btn.classList.contains("empty")) {
-showToast("Slot ready: add " + btn.dataset.src);
-return;
-}
-bigImg.src = btn.dataset.src;
-bigImg.alt = img.alt;
-bigImg.classList.remove("scale-150");
-capEl.textContent = btn.dataset.caption || btn.dataset.src;
-dlg.showModal();
-});
-});
+        btn.addEventListener("click", () => {
+          if (btn.classList.contains("empty")) {
+            showToast("Slot ready: add " + btn.dataset.src);
+            return;
+          }
+          bigImg.src = btn.dataset.src;
+          bigImg.alt = img.alt;
+          bigImg.classList.remove("scale-150");
+          capEl.textContent = btn.dataset.caption || btn.dataset.src;
+          dlg.showModal();
+        });
+      });
 
-bigImg.addEventListener("click", () => {
-bigImg.classList.toggle("scale-150");
-});
+      bigImg.addEventListener("click", () => {
+        bigImg.classList.toggle("scale-150");
+      });
 
-dlg.addEventListener("click", (e) => {
-if (e.target === dlg) dlg.close();
-});
-})();
-</script>
+      dlg.addEventListener("click", (e) => {
+        if (e.target === dlg) dlg.close();
+      });
+    })();
+  </script>
 </body>
 </html>
